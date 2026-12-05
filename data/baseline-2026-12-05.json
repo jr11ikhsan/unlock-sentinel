@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-05",
+  "note": "Realized price change over windows ENDING today — the baseline a warning issued 7/30 days ago would have faced. Source: CoinGecko /coins/{id}/market_chart.",
+  "tokens": [
+    {
+      "id": "solana",
+      "symbol": "SOL",
+      "window30d": {
+        "startPrice": 95.5135174804595,
+        "endPrice": 55.94916237367608,
+        "changePct": -41.42
+      },
+      "window7d": {
+        "startPrice": 71.58541248249719,
+        "endPrice": 55.94916237367608,
+        "changePct": -21.84
+      },
+      "source": {
+        "endpoint": "GET https://pro-api.coingecko.com/api/v3/coins/solana/market_chart?vs_currency=usd&days=31&interval=daily",
+        "fetchedAt": "2026-12-05T18:48:49.283Z"
+      }
+    },
+    {
+      "id": "jupiter-exchange-solana",
+      "symbol": "JUP",
+      "window30d": {
+        "startPrice": 0.25995913871693055,
+        "endPrice": 0.1826392633346178,
+        "changePct": -29.74
+      },
+      "window7d": {
+        "startPrice": 0.24846208779757634,
+        "endPrice": 0.1826392633346178,
+        "changePct": -26.49
+      },
+      "source": {
+        "endpoint": "GET https://pro-api.coingecko.com/api/v3/coins/jupiter-exchange-solana/market_chart?vs_currency=usd&days=31&interval=daily",
+        "fetchedAt": "2026-12-05T18:48:51.396Z"
+      }
+    },
+    {
+      "id": "pyth-network",
+      "symbol": "PYTH",
+      "window30d": {
+        "startPrice": 0.0668440286428956,
+        "endPrice": 0.03856838362727122,
+        "changePct": -42.3
+      },
+      "window7d": {
+        "startPrice": 0.0486041763093637,
+        "endPrice": 0.03856838362727122,
+        "changePct": -20.65
+      },
+      "source": {
+        "endpoint": "GET https://pro-api.coingecko.com/api/v3/coins/pyth-network/market_chart?vs_currency=usd&days=31&interval=daily",
+        "fetchedAt": "2026-12-05T18:48:53.675Z"
+      }
+    },
+    {
+      "id": "raydium",
+      "symbol": "RAY",
+      "window30d": {
+        "startPrice": 1.7294692730670558,
+        "endPrice": 1.0468895750290053,
+        "changePct": -39.47
+      },
+      "window7d": {
+        "startPrice": 1.3030496884909675,
+        "endPrice": 1.0468895750290053,
+        "changePct": -19.66
+      },
+      "source": {
+        "endpoint": "GET https://pro-api.coingecko.com/api/v3/coins/raydium/market_chart?vs_currency=usd&days=31&interval=daily",
+        "fetchedAt": "2026-12-05T18:48:56.468Z"
+      }
+    },
+    {
+      "id": "kamino",
+      "symbol": "KMNO",
+      "window30d": {
+        "startPrice": 0.03678891266845089,
+        "endPrice": 0.019288812417608558,
+        "changePct": -47.57
+      },
+      "window7d": {
+        "startPrice": 0.023911903648317696,
+        "endPrice": 0.019288812417608558,
+        "changePct": -19.33
+      },
+      "source": {
+        "endpoint": "GET https://pro-api.coingecko.com/api/v3/coins/kamino/market_chart?vs_currency=usd&days=31&interval=daily",
+        "fetchedAt": "2026-12-05T18:48:58.814Z"
+      }
+    },
+    {
+      "id": "jito-governance-token",
+      "symbol": "JTO",
+      "window30d": {
+        "startPrice": 0.3653096303255585,
+        "endPrice": 0.15228541900078316,
+        "changePct": -58.31
+      },
+      "window7d": {
+        "startPrice": 0.24061648584609452,
+        "endPrice": 0.15228541900078316,
+        "changePct": -36.71
+      },
+      "source": {
+        "endpoint": "GET https://pro-api.coingecko.com/api/v3/coins/jito-governance-token/market_chart?vs_currency=usd&days=31&interval=daily",
+        "fetchedAt": "2026-12-05T18:49:00.838Z"
+      }
+    },
+    {
+      "id": "orca",
+      "symbol": "ORCA",
+      "window30d": {
+        "startPrice": 1.430520661420742,
+        "endPrice": 1.0193144216948673,
+        "changePct": -28.75
+      },
+      "window7d": {
+        "startPrice": 1.2539913356693482,
+        "endPrice": 1.0193144216948673,
+        "changePct": -18.71
+      },
+      "source": {
+        "endpoint": "GET https://pro-api.coingecko.com/api/v3/coins/orca/market_chart?vs_currency=usd&days=31&interval=daily",
+        "fetchedAt": "2026-12-05T18:49:03.761Z"
+      }
+    },
+    {
+      "id": "drift-protocol",
+      "symbol": "DRIFT",
+      "window30d": {
+        "startPrice": 0.013052583805261536,
+        "endPrice": 0.006462476304854577,
+        "changePct": -50.49
+      },
+      "window7d": {
+        "startPrice": 0.009066652032614727,
+        "endPrice": 0.006462476304854577,
+        "changePct": -28.72
+      },
+      "source": {
+        "endpoint": "GET https://pro-api.coingecko.com/api/v3/coins/drift-protocol/market_chart?vs_currency=usd&days=31&interval=daily",
+        "fetchedAt": "2026-12-05T18:49:05.536Z"
+      }
+    },
+    {
+      "id": "marinade",
+      "symbol": "MNDE",
+      "window30d": {
+        "startPrice": 0.02358207148700318,
+        "endPrice": 0.016106189509136632,
+        "changePct": -31.7
+      },
+      "window7d": {
+        "startPrice": 0.019165073929204253,
+        "endPrice": 0.016106189509136632,
+        "changePct": -15.96
+      },
+      "source": {
+        "endpoint": "GET https://pro-api.coingecko.com/api/v3/coins/marinade/market_chart?vs_currency=usd&days=31&interval=daily",
+        "fetchedAt": "2026-12-05T18:49:07.807Z"
+      }
+    },
+    {
+      "id": "helium",
+      "symbol": "HNT",
+      "window30d": {
+        "startPrice": 0.3344731870539907,
+        "endPrice": 0.1749415568363431,
+        "changePct": -47.7
+      },
+      "window7d": {
+        "startPrice": 0.22852983839113833,
+        "endPrice": 0.1749415568363431,
+        "changePct": -23.45
+      },
+      "source": {
+        "endpoint": "GET https://pro-api.coingecko.com/api/v3/coins/helium/market_chart?vs_currency=usd&days=31&interval=daily",
+        "fetchedAt": "2026-12-05T18:49:11.477Z"
+      }
+    },
+    {
+      "id": "bonk",
+      "symbol": "BONK",
+      "window30d": {
+        "startPrice": 0.00000303504614878287,
+        "endPrice": 0.0000016959647170781512,
+        "changePct": -44.12
+      },
+      "window7d": {
+        "startPrice": 0.000002183807989125221,
+        "endPrice": 0.0000016959647170781512,
+        "changePct": -22.34
+      },
+      "source": {
+        "endpoint": "GET https://pro-api.coingecko.com/api/v3/coins/bonk/market_chart?vs_currency=usd&days=31&interval=daily",
+        "fetchedAt": "2026-12-05T18:49:13.404Z"
+      }
+    },
+    {
+      "id": "dogwifcoin",
+      "symbol": "WIF",
+      "window30d": {
+        "startPrice": 0.1704986378302996,
+        "endPrice": 0.11227990578854906,
+        "changePct": -34.15
+      },
+      "window7d": {
+        "startPrice": 0.14351128318150255,
+        "endPrice": 0.11227990578854906,
+        "changePct": -21.76
+      },
+      "source": {
+        "endpoint": "GET https://pro-api.coingecko.com/api/v3/coins/dogwifcoin/market_chart?vs_currency=usd&days=31&interval=daily",
+        "fetchedAt": "2026-12-05T18:49:15.286Z"
+      }
+    }
+  ]
+}

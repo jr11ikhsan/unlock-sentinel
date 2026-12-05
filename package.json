@@ -1,0 +1,14 @@
+{
+  "name": "unlock-sentinel",
+  "version": "0.1.0",
+  "description": "Unlock Sentinel — autonomous daily agent watching unlock & treasury sell-pressure windows for established Solana tokens. CoinGecko API x Superteam Long Tail (AI Agents track).",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "scan": "node src/scan.js",
+    "outcome": "node src/outcome.js --check",
+    "backfill": "node src/outcome.js --backfill",
+    "render": "node src/render.js",
+    "daily": "node src/scan.js && node src/outcome.js --check && node src/render.js"
+  }
+}
