@@ -18,7 +18,9 @@ const DATA = path.join(ROOT, "data");
 const BRIEFS = path.join(ROOT, "briefs");
 
 // Load local .env (dev only; CI uses repo secrets). Never log values.
-for (const line of fs.readFileSync(path.join(ROOT, ".env"), "utf8").split("\n")) {
+// The .env file is gitignored and absent in CI — skip silently there.
+const envPath = path.join(ROOT, ".env");
+if (fs.existsSync(envPath)) for (const line of fs.readFileSync(envPath, "utf8").split("\n")) {
   const m = line.match(/^([A-Z_]+)=(.*)$/);
   if (m && !process.env[m[1]]) process.env[m[1]] = m[2].trim();
 }

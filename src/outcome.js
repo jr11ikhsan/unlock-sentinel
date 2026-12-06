@@ -15,7 +15,9 @@ import { marketChart, sleep } from "./coingecko.js";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = path.join(ROOT, "data");
-for (const line of fs.readFileSync(path.join(ROOT, ".env"), "utf8").split("\n")) {
+// .env is gitignored and absent in CI (secrets come from the environment) — skip silently there.
+const envPath = path.join(ROOT, ".env");
+if (fs.existsSync(envPath)) for (const line of fs.readFileSync(envPath, "utf8").split("\n")) {
   const m = line.match(/^([A-Z_]+)=(.*)$/);
   if (m && !process.env[m[1]]) process.env[m[1]] = m[2].trim();
 }
