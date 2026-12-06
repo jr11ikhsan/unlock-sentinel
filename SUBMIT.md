@@ -14,7 +14,10 @@ same-day submission). Build window: 1–15 Dec 2026. Results: 22 Dec 2026.
 - **Public repo:** https://github.com/jr11ikhsan/unlock-sentinel
 - **Demo video (≤3 min):** YouTube "Ichan Jr" @IchanJr-o4x — record from
   [`VIDEO-SCRIPT.md`](VIDEO-SCRIPT.md), upload as Public or Unlisted
-  (must be openable by anyone, no sign-in).
+  (must be openable by anyone, no sign-in). File ready in repo:
+  [`video/unlock-sentinel-demo.mp4`](video/unlock-sentinel-demo.mp4) (2:35,
+  narration in [`video/NARRATION.md`](video/NARRATION.md)) — upload it and
+  paste the link into [`SUBMISSION-TEXT.md`](SUBMISSION-TEXT.md).
 - **README already contains:** setup steps + `.env.example` (no real key),
   "How CoinGecko API is used", "How Solana is used", 2 charts
   (`docs/charts/locked-supply.svg`, `docs/charts/top10-concentration.svg`),
@@ -41,7 +44,13 @@ same-day submission). Build window: 1–15 Dec 2026. Results: 22 Dec 2026.
 
 ## Open items before submit
 
-- [ ] Demo video recorded + uploaded (≤3 min) — needs a screen-recording session
-- [ ] Pages site verified live in a browser (first build was still "building" at 18:50 UTC, 6 Dec)
-- [ ] Second daily scan run (gives the first measured unlock pace + first holder-movement data)
+- [x] Demo video recorded (2:35, `video/unlock-sentinel-demo.mp4`,
+  narration in `video/NARRATION.md`) — 6 Dec 2026. Slides rendered from the
+  real scan data (live screen capture was blocked in the build VM); re-record
+  against the live site if a true screen capture is preferred.
+- [ ] Demo video uploaded to YouTube (Ichan Jr) — paste the link into
+  SUBMISSION-TEXT.md; submit only after this.
+- [x] Pages site verified live (HTTP 200, 2026-12-06 scan) — 6 Dec 2026
+- [x] Second daily scan run done (scan 2026-12-06: first measured unlock pace
+  — JTO 2.02%, HNT 2.83% of circ/30d — + first holder-movement data)
 - [ ] Optional: PNG screenshots of the live site for the README (SVG charts already embedded)
