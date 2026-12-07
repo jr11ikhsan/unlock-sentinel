@@ -9,6 +9,7 @@
     "outcome": "node src/outcome.js --check",
     "backfill": "node src/outcome.js --backfill",
     "render": "node src/render.js",
+    "demo": "node src/render.js",
     "daily": "node src/scan.js && node src/outcome.js --check && node src/render.js"
   }
 }

@@ -9,7 +9,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { WATCHLIST, THRESHOLDS } from "./config.js";
+import { WATCHLIST, THRESHOLDS, decisionFor } from "./config.js";
 import { markets, topHolders, sleep } from "./coingecko.js";
 import { tokenSupply, largestAccounts } from "./solana.js";
 
@@ -114,6 +114,21 @@ async function main() {
         : null;
 
     const level = levelFor({ lockedPct, top10Pct, proj30PctOfCirc: proj30 });
+    const decision = decisionFor(level, proj30);
+    // 30d risk, from measured numbers only: projected tokens × today's price.
+    // proj30 is a 1-day measured pace × 30 — noisy; the brief and site say so.
+    const projUsd30 = proj30 !== null && circ !== null && price !== null ? +(proj30 * circ * price).toFixed(2) : null;
+    const risk30d = {
+      projectedPctOfCirc: proj30,
+      projectedUsd: projUsd30,
+      priceChange7dPct: c.price_change_percentage_7d_in_currency ?? null,
+      priceChange30dPct: c.price_change_percentage_30d_in_currency ?? null,
+      invalidatedIf: level === "HIGH"
+        ? "Flag clears if locked < 50% AND top-10 < 40% AND 30d pace < 5% on a later scan."
+        : level === "ELEVATED"
+        ? "Flag clears if locked < 30% AND top-10 < 40% AND 30d pace < 2% on a later scan."
+        : "No flag to clear.",
+    };
     const rec = {
       id: t.id, symbol: t.symbol, name: t.name, mint: t.mint, date: today, scannedAt,
       priceUsd: price, marketCapUsd: c.market_cap ?? null,
@@ -160,6 +175,8 @@ async function main() {
         top10Moving: moving.length,
       },
       alert: { level, moving: moving.length > 0, reason: levelReason(level, { lockedPct, top10Pct, proj30 }) },
+      decision,
+      risk30d,
       outcomeDue: {
         date7d: addDays(today, 7), date30d: addDays(today, 30),
         checked7d: null, checked30d: null, // filled by src/outcome.js
@@ -181,6 +198,7 @@ async function main() {
       priceUsd: r.priceUsd, lockedPct: r.supply.lockedPct, lockedUsd: r.supply.lockedUsd,
       top10Pct: r.holders.top10Pct, movingHolders: r.holders.moving.length,
       projected7dPctOfCirc: r.unlockPace.projected7dPctOfCirc, projected30dPctOfCirc: r.unlockPace.projected30dPctOfCirc,
+      projected30dUsd: r.risk30d.projectedUsd, decision: r.decision.action,
       supplyCrossCheck: r.rpcCrossCheck.supply?.status || r.rpcCrossCheck.rpcSupplyError || "n/a",
       outcomeDue7d: r.outcomeDue.date7d, outcomeDue30d: r.outcomeDue.date30d,
       outcome7d: null, outcome30d: null, source: r.supply.source.endpoint, fetchedAt: r.supply.source.fetchedAt,
@@ -224,24 +242,27 @@ function writeBrief(results, date, scannedAt) {
     ``,
     `## Sell-pressure windows (7d / 30d)`,
     ``,
-    `| Token | Level | Price | Locked % of max | Locked value | Top-10 hold | Moving holders | Proj. unlock 30d (% of circ) | RPC cross-check |`,
-    `|---|---|---|---|---|---|---|---|---|`,
+    `| Token | Level | Decision | Price | Locked % of max | Locked value | Top-10 hold | Moving holders | Proj. unlock pace 30d — INFERRED (% of circ) | RPC cross-check |`,
+    `|---|---|---|---|---|---|---|---|---|---|`,
     ...results.map((r) => {
       const rc = r.rpcCrossCheck.supply?.status || (r.rpcCrossCheck.rpcSupplyError ? "rpc 429/unavailable" : "n/a");
-      return `| ${r.symbol} | ${r.alert.level}${r.holders.moving.length ? " +MOVING" : ""} | $${fmt(r.priceUsd, r.priceUsd < 0.01 ? 6 : 4)} | ${r.supply.lockedPct !== null ? (r.supply.lockedPct * 100).toFixed(1) + "%" : "unknown"} | ${r.supply.lockedUsd !== null ? "$" + fmt(r.supply.lockedUsd, 0) : "unknown"} | ${r.holders.top10Pct !== null ? (r.holders.top10Pct * 100).toFixed(1) + "%" : "n/a"} | ${r.holders.moving.length} | ${r.unlockPace.projected30dPctOfCirc !== null ? (r.unlockPace.projected30dPctOfCirc * 100).toFixed(2) + "%" : "unknown (day 1)"} | ${rc} |`;
+      return `| ${r.symbol} | ${r.alert.level}${r.holders.moving.length ? " +MOVING" : ""} | **${r.decision.action}** — ${r.decision.reason} | $${fmt(r.priceUsd, r.priceUsd < 0.01 ? 6 : 4)} | ${r.supply.lockedPct !== null ? (r.supply.lockedPct * 100).toFixed(1) + "%" : "unknown"} | ${r.supply.lockedUsd !== null ? "$" + fmt(r.supply.lockedUsd, 0) : "unknown"} | ${r.holders.top10Pct !== null ? (r.holders.top10Pct * 100).toFixed(1) + "%" : "n/a"} | ${r.holders.moving.length} | ${r.unlockPace.projected30dPctOfCirc !== null ? (r.unlockPace.projected30dPctOfCirc * 100).toFixed(2) + "%" : "unknown (day 1)"} | ${rc} |`;
     }),
+    ``,
+    `**INFERRED** = projection from the measured day-over-day change in CoinGecko circulating_supply (pace × 30 days), **not a vesting date**. CoinGecko has no unlock/vesting endpoint (verified against the official endpoint overview, 2026-12-07; \`/coins/{id}/tokenomics\` → 404). A 1-day pace is noisy — the 30d projection swings until several days of pace are measured.`,
     ``,
     `## What "pressure window" means here (honest limits)`,
     ``,
     `- CoinGecko's REST API exposes **no per-date vesting/unlock calendar** (verified 2026-12-06: \`/coins/{id}/tokenomics\` → 404, no unlock fields in \`/coins/{id}\`). The Sentinel therefore does **not** claim a calendar. The window is built from three measured signals: locked supply % (CoinGecko), the realized unlock pace (day-over-day change in circulating supply, tracked by the agent itself), and top-10 holder concentration + movement (CoinGecko onchain × Solana RPC).`,
     `- A HIGH alert is a warning to watch, not a prediction that price will fall. Every alert is logged in \`data/decision-log.jsonl\` with outcome dates +7d/+30d; \`npm run outcome\` checks what actually happened to the price and writes it back — no causal claim, just the record.`,
+    `- Decisions are the agent's own, from the alert level: HIGH → TRIM / HEDGE, ELEVATED → HOLD + WATCH, WATCH → HOLD. A decision is a starting point for the holder, not advice — the log exists so anyone can check whether following it would have helped.`,
     `- "unknown" is reported as unknown. If RPC is rate-limited (429), the cross-check says so instead of silently using one source.`,
     ``,
     `## Per-token notes`,
     ``,
     ...results.map((r) => `- **${r.symbol}** (${r.alert.level}): ${r.alert.reason}${r.holders.moving.length ? ` ${r.holders.moving.length} top-10 holder(s) changed balance since last scan.` : ""}${r.rpcCrossCheck.supply?.status === "CONFLICT" ? ` ⚠️ SUPPLY CONFLICT: CoinGecko total ${fmt(r.rpcCrossCheck.supply.cgTotal, 0)} vs RPC ${fmt(r.rpcCrossCheck.supply.rpcTotal, 0)} (${r.rpcCrossCheck.supply.diffPct}%).` : ""}`),
     ``,
-    `*Data: CoinGecko API. Not financial advice.*`,
+    `*Data: CoinGecko API — [Powered by CoinGecko](https://www.coingecko.com). Alert levels, scores and decisions are computed by Unlock Sentinel, not CoinGecko fields. Not financial advice.*`,
   ];
   fs.writeFileSync(path.join(BRIEFS, `brief-${date}.md`), lines.join("\n"));
 }
