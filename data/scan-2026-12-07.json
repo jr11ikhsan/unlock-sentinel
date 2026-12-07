@@ -1,0 +1,1908 @@
+{
+  "date": "2026-12-07",
+  "scannedAt": "2026-12-07T02:09:31.537Z",
+  "tokens": [
+    {
+      "id": "solana",
+      "symbol": "SOL",
+      "name": "Solana",
+      "mint": null,
+      "date": "2026-12-07",
+      "scannedAt": "2026-12-07T02:09:31.537Z",
+      "priceUsd": 61.27,
+      "marketCapUsd": 36377172429,
+      "priceChange7dPct": -14.6076,
+      "priceChange30dPct": -32.3752,
+      "supply": {
+        "circulating": 593756622.9823015,
+        "total": 638831513.0342119,
+        "max": null,
+        "locked": 45074890.0519104,
+        "lockedPct": 0.0706,
+        "lockedUsd": 2761738513.48,
+        "source": {
+          "endpoint": "GET https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=solana%2Cjupiter-exchange-solana%2Cpyth-network%2Craydium%2Ckamino%2Cjito-governance-token%2Corca%2Cdrift-protocol%2Cmarinade%2Chelium%2Cbonk%2Cdogwifcoin&order=market_cap_desc&per_page=50&page=1&price_change_percentage=7d%2C30d",
+          "fetchedAt": "2026-12-07T02:09:31.833Z"
+        }
+      },
+      "unlockPace": {
+        "tokensPerDay": 699612.87,
+        "measuredOverDays": 1,
+        "projected7dPctOfCirc": 0.0082,
+        "projected30dPctOfCirc": 0.0353,
+        "note": "Measured day-over-day change in CoinGecko circulating_supply."
+      },
+      "holders": {
+        "top10Pct": null,
+        "top1Pct": null,
+        "top1Address": null,
+        "top10": [],
+        "moving": [],
+        "source": {
+          "endpoint": null,
+          "fetchedAt": null,
+          "error": null
+        },
+        "note": "Native SOL has no token mint — holder data not applicable."
+      },
+      "rpcCrossCheck": {
+        "supply": null,
+        "top1Holder": null,
+        "rpcSupplyError": null,
+        "rpcLargestError": null,
+        "source": {
+          "supplyEndpoint": null,
+          "largestEndpoint": null,
+          "fetchedAt": null
+        }
+      },
+      "window7d": {
+        "lockedPctOfMax": 7.06,
+        "projectedUnlockPctOfCirc": 0.82,
+        "top10Moving": 0
+      },
+      "window30d": {
+        "lockedPctOfMax": 7.06,
+        "projectedUnlockPctOfCirc": 3.53,
+        "top10Moving": 0
+      },
+      "alert": {
+        "level": "ELEVATED",
+        "moving": false,
+        "reason": "Measured unlock pace projects >=2% of circulating supply unlocked in 30d (3.53%)."
+      },
+      "outcomeDue": {
+        "date7d": "2026-12-14",
+        "date30d": "2027-01-06",
+        "checked7d": null,
+        "checked30d": null
+      }
+    },
+    {
+      "id": "jupiter-exchange-solana",
+      "symbol": "JUP",
+      "name": "Jupiter",
+      "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "date": "2026-12-07",
+      "scannedAt": "2026-12-07T02:09:31.537Z",
+      "priceUsd": 0.212164,
+      "marketCapUsd": 704250802,
+      "priceChange7dPct": -14.8791,
+      "priceChange30dPct": -13.6138,
+      "supply": {
+        "circulating": 3319369204.37,
+        "total": 6861485465.19177,
+        "max": 10000000000,
+        "locked": 6680630795.63,
+        "lockedPct": 0.6681,
+        "lockedUsd": 1417389352.12,
+        "source": {
+          "endpoint": "GET https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=solana%2Cjupiter-exchange-solana%2Cpyth-network%2Craydium%2Ckamino%2Cjito-governance-token%2Corca%2Cdrift-protocol%2Cmarinade%2Chelium%2Cbonk%2Cdogwifcoin&order=market_cap_desc&per_page=50&page=1&price_change_percentage=7d%2C30d",
+          "fetchedAt": "2026-12-07T02:09:31.833Z"
+        }
+      },
+      "unlockPace": {
+        "tokensPerDay": 0,
+        "measuredOverDays": 1,
+        "projected7dPctOfCirc": 0,
+        "projected30dPctOfCirc": 0,
+        "note": "Measured day-over-day change in CoinGecko circulating_supply."
+      },
+      "holders": {
+        "top10Pct": 0.6468,
+        "top1Pct": 0.2478,
+        "top1Address": "EXJHiMkj6NRFDfhWBMKccHNwdSpCT7tdvQeRf87yHm6T",
+        "top10": [
+          {
+            "rank": 1,
+            "address": "EXJHiMkj6NRFDfhWBMKccHNwdSpCT7tdvQeRf87yHm6T",
+            "amount": 1700000000.10888,
+            "percentage": 24.776,
+            "valueUsd": 360898491.19
+          },
+          {
+            "rank": 2,
+            "address": "61aq585V8cR2sZBeawJFt2NPqmN7zDi1sws4KLs5xHXV",
+            "amount": 1682700001.58308,
+            "percentage": 24.5238,
+            "valueUsd": 357225818.62
+          },
+          {
+            "rank": 3,
+            "address": "6tZT9AUcQn4iHMH79YZEXSy55kDLQ4VbA3PMtfLVNsFX",
+            "amount": 199763551.954335,
+            "percentage": 2.9114,
+            "valueUsd": 42408449.7
+          },
+          {
+            "rank": 4,
+            "address": "FVhQ3QHvXudWSdGix2sdcG47YmrmUxRhf3KCBmiKfekf",
+            "amount": 173404950.752821,
+            "percentage": 2.5272,
+            "valueUsd": 36812697.11
+          },
+          {
+            "rank": 5,
+            "address": "6DByueU46di4eSLW19Q5dg3oCBGL4knENTtHqVxrWA3P",
+            "amount": 159890361,
+            "percentage": 2.3303,
+            "valueUsd": 33943641.2
+          },
+          {
+            "rank": 6,
+            "address": "Any5gL74oUQy9Psb3goym9STaYMau4CMrTkryS37T7iz",
+            "amount": 130282971.024728,
+            "percentage": 1.8988,
+            "valueUsd": 27658192.75
+          },
+          {
+            "rank": 7,
+            "address": "CbU4oSFCk8SVgW23NLvb5BwctvWcZZHfxRD6HudP8gAo",
+            "amount": 126376933.041118,
+            "percentage": 1.8418,
+            "valueUsd": 26828967.33
+          },
+          {
+            "rank": 8,
+            "address": "CPZmKkAhD2wv1Z21EUZvdH8ZeSD13geAnSfyVBwcW8XK",
+            "amount": 103869516.852063,
+            "percentage": 1.5138,
+            "valueUsd": 22050795.24
+          },
+          {
+            "rank": 9,
+            "address": "6wsjaQTidXNqmPDw4st2yMtFmTk7yyBEox5SydFQeJe7",
+            "amount": 94414767.978779,
+            "percentage": 1.376,
+            "valueUsd": 20043616.06
+          },
+          {
+            "rank": 10,
+            "address": "3gd3dqgtJ4jWfBfLYTX67DALFetjc5iS72sCgRhCkW2u",
+            "amount": 67300002,
+            "percentage": 0.9808,
+            "valueUsd": 14287334.81
+          }
+        ],
+        "moving": [
+          {
+            "address": "6tZT9AUcQn4iHMH79YZEXSy55kDLQ4VbA3PMtfLVNsFX",
+            "rank": 3,
+            "deltaTokens": 496991.23,
+            "deltaPctOfHolding": 0.25
+          }
+        ],
+        "source": {
+          "endpoint": "GET https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/top_holders?holders=10",
+          "fetchedAt": "2026-12-07T02:09:31.950Z",
+          "error": null
+        },
+        "note": null
+      },
+      "rpcCrossCheck": {
+        "supply": {
+          "cgTotal": 6861485465.19177,
+          "rpcTotal": 6861485377.980806,
+          "diffPct": 0,
+          "status": "match"
+        },
+        "top1Holder": null,
+        "rpcSupplyError": null,
+        "rpcLargestError": "HTTP 429 Too Many Requests",
+        "source": {
+          "supplyEndpoint": "POST https://api.mainnet-beta.solana.com getTokenSupply",
+          "largestEndpoint": "POST https://api.mainnet-beta.solana.com getTokenLargestAccounts",
+          "fetchedAt": "2026-12-07T02:09:32.141Z"
+        }
+      },
+      "window7d": {
+        "lockedPctOfMax": 66.81,
+        "projectedUnlockPctOfCirc": 0,
+        "top10Moving": 1
+      },
+      "window30d": {
+        "lockedPctOfMax": 66.81,
+        "projectedUnlockPctOfCirc": 0,
+        "top10Moving": 1
+      },
+      "alert": {
+        "level": "HIGH",
+        "moving": true,
+        "reason": ">=50% of max supply still locked (66.8%) AND top-10 holders control >=40% (64.7%)."
+      },
+      "outcomeDue": {
+        "date7d": "2026-12-14",
+        "date30d": "2027-01-06",
+        "checked7d": null,
+        "checked30d": null
+      }
+    },
+    {
+      "id": "pyth-network",
+      "symbol": "PYTH",
+      "name": "Pyth",
+      "mint": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+      "date": "2026-12-07",
+      "scannedAt": "2026-12-07T02:09:31.537Z",
+      "priceUsd": 0.04225263,
+      "marketCapUsd": 332737653,
+      "priceChange7dPct": -8.0481,
+      "priceChange30dPct": -37.0569,
+      "supply": {
+        "circulating": 7874957739.362296,
+        "total": 10000000000,
+        "max": 10000000000,
+        "locked": 2125042260.637704,
+        "lockedPct": 0.2125,
+        "lockedUsd": 89788624.37,
+        "source": {
+          "endpoint": "GET https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=solana%2Cjupiter-exchange-solana%2Cpyth-network%2Craydium%2Ckamino%2Cjito-governance-token%2Corca%2Cdrift-protocol%2Cmarinade%2Chelium%2Cbonk%2Cdogwifcoin&order=market_cap_desc&per_page=50&page=1&price_change_percentage=7d%2C30d",
+          "fetchedAt": "2026-12-07T02:09:31.833Z"
+        }
+      },
+      "unlockPace": {
+        "tokensPerDay": -0.68,
+        "measuredOverDays": 1,
+        "projected7dPctOfCirc": 0,
+        "projected30dPctOfCirc": 0,
+        "note": "Measured day-over-day change in CoinGecko circulating_supply."
+      },
+      "holders": {
+        "top10Pct": 0.4569,
+        "top1Pct": 0.1272,
+        "top1Address": "5WumPYv4jDPRqWjWr3EeybLczpcohHrMPShK9WQ85qfY",
+        "top10": [
+          {
+            "rank": 1,
+            "address": "5WumPYv4jDPRqWjWr3EeybLczpcohHrMPShK9WQ85qfY",
+            "amount": 1272181368.132316,
+            "percentage": 12.7219,
+            "valueUsd": 54261728.68
+          },
+          {
+            "rank": 2,
+            "address": "9HwAxuuowYi3396rfUPk2dFzGvB1H87i8oC2BkEcR4QD",
+            "amount": 584610336.001007,
+            "percentage": 5.8461,
+            "valueUsd": 24935098.27
+          },
+          {
+            "rank": 3,
+            "address": "Ffz4sGA4ZM5i5s6dgP4oHNUoc5q4pEV3gTarULYcjc2Q",
+            "amount": 574885828.362834,
+            "percentage": 5.7489,
+            "valueUsd": 24520323.61
+          },
+          {
+            "rank": 4,
+            "address": "E294htaeagKoGLJmCpr4gkJF3B4uUEnTcq7kExX7WJGM",
+            "amount": 512274487.155953,
+            "percentage": 5.1228,
+            "valueUsd": 21849792.75
+          },
+          {
+            "rank": 5,
+            "address": "8m5Aj17QvyLXuS747LEWMhoQ7gWrSNXia2ZfpBK4C5za",
+            "amount": 469846365.398547,
+            "percentage": 4.6985,
+            "valueUsd": 20040126.85
+          },
+          {
+            "rank": 6,
+            "address": "5cz3Jz3QnDmTsQiw5MwkfV9tq4zf2yCzWcH7tXq5BxCw",
+            "amount": 342145831.999166,
+            "percentage": 3.4215,
+            "valueUsd": 14593378.56
+          },
+          {
+            "rank": 7,
+            "address": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+            "amount": 240000000,
+            "percentage": 2.4,
+            "valueUsd": 10236602.43
+          },
+          {
+            "rank": 8,
+            "address": "3Fy5oFavnWzTZ8YRBhZkyT3ioKtBSDVVxFkbSPefJHyF",
+            "amount": 213982483.869955,
+            "percentage": 2.1398,
+            "valueUsd": 9126890.06
+          },
+          {
+            "rank": 9,
+            "address": "HTyLUKeseSzwb5wk1qXPMZUgi857BUfgH36KRL98EUzn",
+            "amount": 180000000,
+            "percentage": 1.8,
+            "valueUsd": 7677451.82
+          },
+          {
+            "rank": 10,
+            "address": "3gd3dqgtJ4jWfBfLYTX67DALFetjc5iS72sCgRhCkW2u",
+            "amount": 178982961.65,
+            "percentage": 1.7898,
+            "valueUsd": 7634072.58
+          }
+        ],
+        "moving": [],
+        "source": {
+          "endpoint": "GET https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/top_holders?holders=10",
+          "fetchedAt": "2026-12-07T02:09:38.574Z",
+          "error": null
+        },
+        "note": null
+      },
+      "rpcCrossCheck": {
+        "supply": {
+          "cgTotal": 10000000000,
+          "rpcTotal": 9999957739.362295,
+          "diffPct": -0.0004,
+          "status": "match"
+        },
+        "top1Holder": null,
+        "rpcSupplyError": null,
+        "rpcLargestError": "HTTP 429 Too Many Requests",
+        "source": {
+          "supplyEndpoint": "POST https://api.mainnet-beta.solana.com getTokenSupply",
+          "largestEndpoint": "POST https://api.mainnet-beta.solana.com getTokenLargestAccounts",
+          "fetchedAt": "2026-12-07T02:09:38.762Z"
+        }
+      },
+      "window7d": {
+        "lockedPctOfMax": 21.25,
+        "projectedUnlockPctOfCirc": 0,
+        "top10Moving": 0
+      },
+      "window30d": {
+        "lockedPctOfMax": 21.25,
+        "projectedUnlockPctOfCirc": 0,
+        "top10Moving": 0
+      },
+      "alert": {
+        "level": "ELEVATED",
+        "moving": false,
+        "reason": "Top-10 holders control >=40% (45.7%)."
+      },
+      "outcomeDue": {
+        "date7d": "2026-12-14",
+        "date30d": "2027-01-06",
+        "checked7d": null,
+        "checked30d": null
+      }
+    },
+    {
+      "id": "raydium",
+      "symbol": "RAY",
+      "name": "Raydium",
+      "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+      "date": "2026-12-07",
+      "scannedAt": "2026-12-07T02:09:31.537Z",
+      "priceUsd": 1.23,
+      "marketCapUsd": 332640272,
+      "priceChange7dPct": -5.025,
+      "priceChange30dPct": -31.8462,
+      "supply": {
+        "circulating": 269963496.376178,
+        "total": 554997252.110478,
+        "max": 555000000,
+        "locked": 285036503.623822,
+        "lockedPct": 0.5136,
+        "lockedUsd": 350594899.46,
+        "source": {
+          "endpoint": "GET https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=solana%2Cjupiter-exchange-solana%2Cpyth-network%2Craydium%2Ckamino%2Cjito-governance-token%2Corca%2Cdrift-protocol%2Cmarinade%2Chelium%2Cbonk%2Cdogwifcoin&order=market_cap_desc&per_page=50&page=1&price_change_percentage=7d%2C30d",
+          "fetchedAt": "2026-12-07T02:09:31.833Z"
+        }
+      },
+      "unlockPace": {
+        "tokensPerDay": 0,
+        "measuredOverDays": 1,
+        "projected7dPctOfCirc": 0,
+        "projected30dPctOfCirc": 0,
+        "note": "Measured day-over-day change in CoinGecko circulating_supply."
+      },
+      "holders": {
+        "top10Pct": 0.8283,
+        "top1Pct": 0.5093,
+        "top1Address": "8pFhUqCU7Fkxfg2DLytRDf7a9oK4XGtN92PrYwtVQc6G",
+        "top10": [
+          {
+            "rank": 1,
+            "address": "8pFhUqCU7Fkxfg2DLytRDf7a9oK4XGtN92PrYwtVQc6G",
+            "amount": 282662120.307711,
+            "percentage": 50.9304,
+            "valueUsd": 348245233.97
+          },
+          {
+            "rank": 2,
+            "address": "DdHDoz94o2WJmD9myRobHCwtx1bESpHTd4SSPe6VEZaz",
+            "amount": 89164781.49742,
+            "percentage": 16.0658,
+            "valueUsd": 109852746.31
+          },
+          {
+            "rank": 3,
+            "address": "4qD717qKoj3Sm8YfHMSR7tSKjWn5An817nArA6nGdcUR",
+            "amount": 45165303.889184,
+            "percentage": 8.1379,
+            "valueUsd": 55644533.49
+          },
+          {
+            "rank": 4,
+            "address": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+            "amount": 16000000,
+            "percentage": 2.8829,
+            "valueUsd": 19712311.43
+          },
+          {
+            "rank": 5,
+            "address": "GThUX1Atko4tqhN2NaiTazWSeFWMuiUvfFnyJyUghFMJ",
+            "amount": 8866976.406798,
+            "percentage": 1.5977,
+            "valueUsd": 10924287.52
+          },
+          {
+            "rank": 6,
+            "address": "3gd3dqgtJ4jWfBfLYTX67DALFetjc5iS72sCgRhCkW2u",
+            "amount": 4451040.961646,
+            "percentage": 0.802,
+            "valueUsd": 5483769.1
+          },
+          {
+            "rank": 7,
+            "address": "5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",
+            "amount": 4295188.223252,
+            "percentage": 0.7739,
+            "valueUsd": 5291755.49
+          },
+          {
+            "rank": 8,
+            "address": "1x1TSxjBcj4H6Qt9iWMfMrSX2DRqFEcJvAHk6P28dwU",
+            "amount": 3435805.101195,
+            "percentage": 0.6191,
+            "valueUsd": 4232978.76
+          },
+          {
+            "rank": 9,
+            "address": "EFE3j1pcSP1paUzA86zW7989ZjsFP2J7ginyUqo4ewqR",
+            "amount": 2873376.437753,
+            "percentage": 0.5177,
+            "valueUsd": 3540055.7
+          },
+          {
+            "rank": 10,
+            "address": "CBEADkb8TZAXHjVE3zwad4L995GZE7rJcacJ7asebkVG",
+            "amount": 2788349.262835,
+            "percentage": 0.5024,
+            "valueUsd": 3435300.56
+          }
+        ],
+        "moving": [
+          {
+            "address": "DdHDoz94o2WJmD9myRobHCwtx1bESpHTd4SSPe6VEZaz",
+            "rank": 2,
+            "deltaTokens": 18859.43,
+            "deltaPctOfHolding": 0.02
+          },
+          {
+            "address": "4qD717qKoj3Sm8YfHMSR7tSKjWn5An817nArA6nGdcUR",
+            "rank": 3,
+            "deltaTokens": -53323.82,
+            "deltaPctOfHolding": -0.12
+          },
+          {
+            "address": "3gd3dqgtJ4jWfBfLYTX67DALFetjc5iS72sCgRhCkW2u",
+            "rank": 6,
+            "deltaTokens": -600000,
+            "deltaPctOfHolding": -11.88
+          },
+          {
+            "address": "5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",
+            "rank": 7,
+            "deltaTokens": -258025.98,
+            "deltaPctOfHolding": -5.67
+          }
+        ],
+        "source": {
+          "endpoint": "GET https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/top_holders?holders=10",
+          "fetchedAt": "2026-12-07T02:09:45.185Z",
+          "error": null
+        },
+        "note": null
+      },
+      "rpcCrossCheck": {
+        "supply": {
+          "cgTotal": 554997252.110478,
+          "rpcTotal": 554997252.029165,
+          "diffPct": 0,
+          "status": "match"
+        },
+        "top1Holder": null,
+        "rpcSupplyError": null,
+        "rpcLargestError": "HTTP 429 Too Many Requests",
+        "source": {
+          "supplyEndpoint": "POST https://api.mainnet-beta.solana.com getTokenSupply",
+          "largestEndpoint": "POST https://api.mainnet-beta.solana.com getTokenLargestAccounts",
+          "fetchedAt": "2026-12-07T02:09:45.377Z"
+        }
+      },
+      "window7d": {
+        "lockedPctOfMax": 51.36,
+        "projectedUnlockPctOfCirc": 0,
+        "top10Moving": 4
+      },
+      "window30d": {
+        "lockedPctOfMax": 51.36,
+        "projectedUnlockPctOfCirc": 0,
+        "top10Moving": 4
+      },
+      "alert": {
+        "level": "HIGH",
+        "moving": true,
+        "reason": ">=50% of max supply still locked (51.4%) AND top-10 holders control >=40% (82.8%)."
+      },
+      "outcomeDue": {
+        "date7d": "2026-12-14",
+        "date30d": "2027-01-06",
+        "checked7d": null,
+        "checked30d": null
+      }
+    },
+    {
+      "id": "kamino",
+      "symbol": "KMNO",
+      "name": "Kamino",
+      "mint": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+      "date": "2026-12-07",
+      "scannedAt": "2026-12-07T02:09:31.537Z",
+      "priceUsd": 0.01913499,
+      "marketCapUsd": 117824391,
+      "priceChange7dPct": -16.6753,
+      "priceChange30dPct": -44.6901,
+      "supply": {
+        "circulating": 6157534641.25,
+        "total": 9999954253.995823,
+        "max": 10000000000,
+        "locked": 3842465358.75,
+        "lockedPct": 0.3842,
+        "lockedUsd": 73525536.22,
+        "source": {
+          "endpoint": "GET https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=solana%2Cjupiter-exchange-solana%2Cpyth-network%2Craydium%2Ckamino%2Cjito-governance-token%2Corca%2Cdrift-protocol%2Cmarinade%2Chelium%2Cbonk%2Cdogwifcoin&order=market_cap_desc&per_page=50&page=1&price_change_percentage=7d%2C30d",
+          "fetchedAt": "2026-12-07T02:09:31.833Z"
+        }
+      },
+      "unlockPace": {
+        "tokensPerDay": 7534247.25,
+        "measuredOverDays": 1,
+        "projected7dPctOfCirc": 0.0086,
+        "projected30dPctOfCirc": 0.0367,
+        "note": "Measured day-over-day change in CoinGecko circulating_supply."
+      },
+      "holders": {
+        "top10Pct": 0.5239,
+        "top1Pct": 0.199,
+        "top1Address": "GvXkGJiAnGv9wBW6XTD9ALYNFWsjJhQ4aA3NBbAEiRVU",
+        "top10": [
+          {
+            "rank": 1,
+            "address": "GvXkGJiAnGv9wBW6XTD9ALYNFWsjJhQ4aA3NBbAEiRVU",
+            "amount": 1989505884.409367,
+            "percentage": 19.8951,
+            "valueUsd": 38076393.28
+          },
+          {
+            "rank": 2,
+            "address": "Ec6MuWtpvFcVyMsp7vipKCg1CMkKrWHZpWPdnJF16G57",
+            "amount": 592489799.486466,
+            "percentage": 5.9249,
+            "valueUsd": 11339435.99
+          },
+          {
+            "rank": 3,
+            "address": "8civ8uAA4RMY8Ho6DmJzgatAqutsRDL4hkmmCXtxZ8ew",
+            "amount": 565681470.000001,
+            "percentage": 5.6568,
+            "valueUsd": 10826361.61
+          },
+          {
+            "rank": 4,
+            "address": "4x3uU27N1cfmBx8JerY13ZzdNxgmgQdiZUSFZQHbhe1B",
+            "amount": 400000001,
+            "percentage": 4,
+            "valueUsd": 7655447.25
+          },
+          {
+            "rank": 5,
+            "address": "4uD7K6KCFfAWoeJVeDKk2V5fuRd8X4Y926cAqeoAhD8N",
+            "amount": 367000001.000001,
+            "percentage": 3.67,
+            "valueUsd": 7023872.85
+          },
+          {
+            "rank": 6,
+            "address": "6EyjmmTYdAEyoLN1eTynuGvQPRq8mR4HKrW9uBqWqi7N",
+            "amount": 333333333,
+            "percentage": 3.3333,
+            "valueUsd": 6379539.35
+          },
+          {
+            "rank": 7,
+            "address": "G2VtFJ9P5P7qjz5bcfwVQw6DGJ2sYBUTXf7npQy5PZ2R",
+            "amount": 328390935.0019,
+            "percentage": 3.2839,
+            "valueUsd": 6284948.68
+          },
+          {
+            "rank": 8,
+            "address": "Ad29ikw7DwEEbFTW6LEDVNC3cxGrNdsY4r276FAeT1Dt",
+            "amount": 255251141.297361,
+            "percentage": 2.5525,
+            "valueUsd": 4885154.11
+          },
+          {
+            "rank": 9,
+            "address": "6AapP9rsXMsNTJEMbKUatmzLeYwkZSJWd84c6PLBJNvK",
+            "amount": 240000001,
+            "percentage": 2.4,
+            "valueUsd": 4593268.36
+          },
+          {
+            "rank": 10,
+            "address": "G9bARD4KGGgt7dJRWQf9PTz69ndQJKkEJdg3c6NXGmTD",
+            "amount": 167518163.778828,
+            "percentage": 1.6752,
+            "valueUsd": 3206066.16
+          }
+        ],
+        "moving": [
+          {
+            "address": "Ec6MuWtpvFcVyMsp7vipKCg1CMkKrWHZpWPdnJF16G57",
+            "rank": 2,
+            "deltaTokens": 45298.58,
+            "deltaPctOfHolding": 0.01
+          }
+        ],
+        "source": {
+          "endpoint": "GET https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS/top_holders?holders=10",
+          "fetchedAt": "2026-12-07T02:09:51.774Z",
+          "error": null
+        },
+        "note": null
+      },
+      "rpcCrossCheck": {
+        "supply": {
+          "cgTotal": 9999954253.995823,
+          "rpcTotal": 9999954252.425262,
+          "diffPct": 0,
+          "status": "match"
+        },
+        "top1Holder": null,
+        "rpcSupplyError": null,
+        "rpcLargestError": "HTTP 429 Too Many Requests",
+        "source": {
+          "supplyEndpoint": "POST https://api.mainnet-beta.solana.com getTokenSupply",
+          "largestEndpoint": "POST https://api.mainnet-beta.solana.com getTokenLargestAccounts",
+          "fetchedAt": "2026-12-07T02:09:51.962Z"
+        }
+      },
+      "window7d": {
+        "lockedPctOfMax": 38.42,
+        "projectedUnlockPctOfCirc": 0.86,
+        "top10Moving": 1
+      },
+      "window30d": {
+        "lockedPctOfMax": 38.42,
+        "projectedUnlockPctOfCirc": 3.67,
+        "top10Moving": 1
+      },
+      "alert": {
+        "level": "ELEVATED",
+        "moving": true,
+        "reason": "Measured unlock pace projects >=2% of circulating supply unlocked in 30d (3.67%)."
+      },
+      "outcomeDue": {
+        "date7d": "2026-12-14",
+        "date30d": "2027-01-06",
+        "checked7d": null,
+        "checked30d": null
+      }
+    },
+    {
+      "id": "jito-governance-token",
+      "symbol": "JTO",
+      "name": "Jito",
+      "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+      "date": "2026-12-07",
+      "scannedAt": "2026-12-07T02:09:31.537Z",
+      "priceUsd": 0.160091,
+      "marketCapUsd": 88419925,
+      "priceChange7dPct": -29.146,
+      "priceChange30dPct": -54.1493,
+      "supply": {
+        "circulating": 552309545.9,
+        "total": 1000000000,
+        "max": null,
+        "locked": 447690454.1,
+        "lockedPct": 0.4477,
+        "lockedUsd": 71671212.49,
+        "source": {
+          "endpoint": "GET https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=solana%2Cjupiter-exchange-solana%2Cpyth-network%2Craydium%2Ckamino%2Cjito-governance-token%2Corca%2Cdrift-protocol%2Cmarinade%2Chelium%2Cbonk%2Cdogwifcoin&order=market_cap_desc&per_page=50&page=1&price_change_percentage=7d%2C30d",
+          "fetchedAt": "2026-12-07T02:09:31.833Z"
+        }
+      },
+      "unlockPace": {
+        "tokensPerDay": 370290,
+        "measuredOverDays": 1,
+        "projected7dPctOfCirc": 0.0047,
+        "projected30dPctOfCirc": 0.0201,
+        "note": "Measured day-over-day change in CoinGecko circulating_supply."
+      },
+      "holders": {
+        "top10Pct": 0.4949,
+        "top1Pct": 0.2132,
+        "top1Address": "5eosrve6LktMZgVNszYzebgmmC7BjLK8NoWyRQtcmGTF",
+        "top10": [
+          {
+            "rank": 1,
+            "address": "5eosrve6LktMZgVNszYzebgmmC7BjLK8NoWyRQtcmGTF",
+            "amount": 210145673.77817017,
+            "percentage": 21.3164,
+            "valueUsd": 33739286.35
+          },
+          {
+            "rank": 2,
+            "address": "5SybwTvGno6SBApbGinXyLqhnPzs47aaBG4PShyPT8ey",
+            "amount": 55289457.37276495,
+            "percentage": 5.6084,
+            "valueUsd": 8876827.21
+          },
+          {
+            "rank": 3,
+            "address": "7r5xFtcJZpc8vtzBCc1S9ooR2xadHt1jcT8HiH23a1x1",
+            "amount": 43039906.89162722,
+            "percentage": 4.3658,
+            "valueUsd": 6910138.65
+          },
+          {
+            "rank": 4,
+            "address": "ESnLXehGeReTRw3WxxEZwB4u2C9gAe8dMbob8Q4gm9Yg",
+            "amount": 30759265.313000925,
+            "percentage": 3.1201,
+            "valueUsd": 4938458.36
+          },
+          {
+            "rank": 5,
+            "address": "3gd3dqgtJ4jWfBfLYTX67DALFetjc5iS72sCgRhCkW2u",
+            "amount": 30684347.64269552,
+            "percentage": 3.1125,
+            "valueUsd": 4926430.19
+          },
+          {
+            "rank": 6,
+            "address": "2RFu5Vp4uzECctKfTi7twpSLyFkBUg8erCmHZ8ay1Dvv",
+            "amount": 29245635.344189208,
+            "percentage": 2.9666,
+            "valueUsd": 4695442.2
+          },
+          {
+            "rank": 7,
+            "address": "MbzL6v1mDkF8QW6r9TJKV6eaiYSf6MNtpVei2ciFQHN",
+            "amount": 27517538.16652711,
+            "percentage": 2.7913,
+            "valueUsd": 4417992.92
+          },
+          {
+            "rank": 8,
+            "address": "jjCAwuuNpJCNMLAanpwgJZ6cdXzLPXe2GfD6TaDQBXt",
+            "amount": 21162097.774988186,
+            "percentage": 2.1466,
+            "valueUsd": 3397614.92
+          },
+          {
+            "rank": 9,
+            "address": "HGg7Gb7zmQ5kYBXMkDoZTxKZL3vkDhtMkv79243ULSvZ",
+            "amount": 20000186.91274556,
+            "percentage": 2.0287,
+            "valueUsd": 3211067.93
+          },
+          {
+            "rank": 10,
+            "address": "Gj6dAtRwGfnUXtJ5XnAoqemidPF1vv1W9n4g4cg8EoZ3",
+            "amount": 20000185.912736215,
+            "percentage": 2.0287,
+            "valueUsd": 3211067.77
+          }
+        ],
+        "moving": [
+          {
+            "address": "5eosrve6LktMZgVNszYzebgmmC7BjLK8NoWyRQtcmGTF",
+            "rank": 1,
+            "deltaTokens": 2001.69,
+            "deltaPctOfHolding": 0
+          }
+        ],
+        "source": {
+          "endpoint": "GET https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL/top_holders?holders=10",
+          "fetchedAt": "2026-12-07T02:09:58.420Z",
+          "error": null
+        },
+        "note": null
+      },
+      "rpcCrossCheck": {
+        "supply": {
+          "cgTotal": 1000000000,
+          "rpcTotal": 985840285.2804928,
+          "diffPct": -1.416,
+          "status": "CONFLICT"
+        },
+        "top1Holder": null,
+        "rpcSupplyError": null,
+        "rpcLargestError": "HTTP 429 Too Many Requests",
+        "source": {
+          "supplyEndpoint": "POST https://api.mainnet-beta.solana.com getTokenSupply",
+          "largestEndpoint": "POST https://api.mainnet-beta.solana.com getTokenLargestAccounts",
+          "fetchedAt": "2026-12-07T02:09:58.600Z"
+        }
+      },
+      "window7d": {
+        "lockedPctOfMax": 44.77,
+        "projectedUnlockPctOfCirc": 0.47,
+        "top10Moving": 1
+      },
+      "window30d": {
+        "lockedPctOfMax": 44.77,
+        "projectedUnlockPctOfCirc": 2.01,
+        "top10Moving": 1
+      },
+      "alert": {
+        "level": "ELEVATED",
+        "moving": true,
+        "reason": "Measured unlock pace projects >=2% of circulating supply unlocked in 30d (2.01%)."
+      },
+      "outcomeDue": {
+        "date7d": "2026-12-14",
+        "date30d": "2027-01-06",
+        "checked7d": null,
+        "checked30d": null
+      }
+    },
+    {
+      "id": "orca",
+      "symbol": "ORCA",
+      "name": "Orca",
+      "mint": "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
+      "date": "2026-12-07",
+      "scannedAt": "2026-12-07T02:09:31.537Z",
+      "priceUsd": 1.093,
+      "marketCapUsd": 66422892,
+      "priceChange7dPct": -11.2966,
+      "priceChange30dPct": -22.3471,
+      "supply": {
+        "circulating": 60798727.184717,
+        "total": 74999495.521856,
+        "max": 100000000,
+        "locked": 39201272.815283,
+        "lockedPct": 0.392,
+        "lockedUsd": 42846991.19,
+        "source": {
+          "endpoint": "GET https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=solana%2Cjupiter-exchange-solana%2Cpyth-network%2Craydium%2Ckamino%2Cjito-governance-token%2Corca%2Cdrift-protocol%2Cmarinade%2Chelium%2Cbonk%2Cdogwifcoin&order=market_cap_desc&per_page=50&page=1&price_change_percentage=7d%2C30d",
+          "fetchedAt": "2026-12-07T02:09:31.833Z"
+        }
+      },
+      "unlockPace": {
+        "tokensPerDay": 0,
+        "measuredOverDays": 1,
+        "projected7dPctOfCirc": 0,
+        "projected30dPctOfCirc": 0,
+        "note": "Measured day-over-day change in CoinGecko circulating_supply."
+      },
+      "holders": {
+        "top10Pct": 0.6221,
+        "top1Pct": 0.1893,
+        "top1Address": "GwH3Hiv5mACLX3ufTw1pFsrhSPon5tdw252DBs4Rx4PV",
+        "top10": [
+          {
+            "rank": 1,
+            "address": "GwH3Hiv5mACLX3ufTw1pFsrhSPon5tdw252DBs4Rx4PV",
+            "amount": 14200768.337139,
+            "percentage": 18.9345,
+            "valueUsd": 15459437.78
+          },
+          {
+            "rank": 2,
+            "address": "CSqKhyW1cpdyjheAx5HXx4ibcnYrzpL5JywEMAkZixBK",
+            "amount": 10728955.712681,
+            "percentage": 14.3054,
+            "valueUsd": 11679904.87
+          },
+          {
+            "rank": 3,
+            "address": "Fue5m7uwemAhv1uyPSC44hd6UpBgAkubxiFCvBGmc8Ah",
+            "amount": 6307187.466557,
+            "percentage": 8.4096,
+            "valueUsd": 6866218.07
+          },
+          {
+            "rank": 4,
+            "address": "5Je5sHZL5HrF8YDiwZDbpnsRSzzbeNYAjQSx4e2U5Uxd",
+            "amount": 3858808.500811,
+            "percentage": 5.1451,
+            "valueUsd": 4200829.74
+          },
+          {
+            "rank": 5,
+            "address": "DbfGbmN89NGpXoEyuNj49tn29XTAr9Tw7y29bBnsJ74v",
+            "amount": 3055566.534326,
+            "percentage": 4.0741,
+            "valueUsd": 3326393.3
+          },
+          {
+            "rank": 6,
+            "address": "6FmYt5Pfw2jUyKiLdYvA5sCjqf5rc2RZMXyqKxzFMQ9F",
+            "amount": 1839919.066636,
+            "percentage": 2.4532,
+            "valueUsd": 2002998.26
+          },
+          {
+            "rank": 7,
+            "address": "8DfHuYFv7VQ6wgcGtVDN2vtFn5ezF52hHNtPWYcqm8hU",
+            "amount": 1715982.610121,
+            "percentage": 2.288,
+            "valueUsd": 1868076.84
+          },
+          {
+            "rank": 8,
+            "address": "AuVBa5BkKaxWNTn66GwE2MR7LtnYoFioWQcr1VTcej44",
+            "amount": 1650785.799237,
+            "percentage": 2.2011,
+            "valueUsd": 1797101.38
+          },
+          {
+            "rank": 9,
+            "address": "CdzS4f8yvEpDkGmU2pMzrdmxDmVkz52MP48j2yvEHSsH",
+            "amount": 1650785.799237,
+            "percentage": 2.2011,
+            "valueUsd": 1797101.38
+          },
+          {
+            "rank": 10,
+            "address": "HEzBty781Xrow7wMcxTmCVV93pYZYfHWpd4kSMBcqAQ6",
+            "amount": 1650785.799237,
+            "percentage": 2.2011,
+            "valueUsd": 1797101.38
+          }
+        ],
+        "moving": [
+          {
+            "address": "CSqKhyW1cpdyjheAx5HXx4ibcnYrzpL5JywEMAkZixBK",
+            "rank": 2,
+            "deltaTokens": -45043.98,
+            "deltaPctOfHolding": -0.42
+          },
+          {
+            "address": "8DfHuYFv7VQ6wgcGtVDN2vtFn5ezF52hHNtPWYcqm8hU",
+            "rank": 7,
+            "deltaTokens": -34971.26,
+            "deltaPctOfHolding": -2
+          }
+        ],
+        "source": {
+          "endpoint": "GET https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE/top_holders?holders=10",
+          "fetchedAt": "2026-12-07T02:10:05.049Z",
+          "error": null
+        },
+        "note": null
+      },
+      "rpcCrossCheck": {
+        "supply": {
+          "cgTotal": 74999495.521856,
+          "rpcTotal": 74999495.521855,
+          "diffPct": 0,
+          "status": "match"
+        },
+        "top1Holder": null,
+        "rpcSupplyError": null,
+        "rpcLargestError": "HTTP 429 Too Many Requests",
+        "source": {
+          "supplyEndpoint": "POST https://api.mainnet-beta.solana.com getTokenSupply",
+          "largestEndpoint": "POST https://api.mainnet-beta.solana.com getTokenLargestAccounts",
+          "fetchedAt": "2026-12-07T02:10:05.225Z"
+        }
+      },
+      "window7d": {
+        "lockedPctOfMax": 39.2,
+        "projectedUnlockPctOfCirc": 0,
+        "top10Moving": 2
+      },
+      "window30d": {
+        "lockedPctOfMax": 39.2,
+        "projectedUnlockPctOfCirc": 0,
+        "top10Moving": 2
+      },
+      "alert": {
+        "level": "ELEVATED",
+        "moving": true,
+        "reason": "Top-10 holders control >=40% (62.2%)."
+      },
+      "outcomeDue": {
+        "date7d": "2026-12-14",
+        "date30d": "2027-01-06",
+        "checked7d": null,
+        "checked30d": null
+      }
+    },
+    {
+      "id": "drift-protocol",
+      "symbol": "DRIFT",
+      "name": "Drift",
+      "mint": "DriFtupJYLTosbwoN8koMbEYSx54aFAVLddWsbksjwg7",
+      "date": "2026-12-07",
+      "scannedAt": "2026-12-07T02:09:31.537Z",
+      "priceUsd": 0.00729617,
+      "marketCapUsd": 5356077,
+      "priceChange7dPct": -22.9202,
+      "priceChange30dPct": -43.6142,
+      "supply": {
+        "circulating": 734094012.56689,
+        "total": 1000000000,
+        "max": 1000000000,
+        "locked": 265905987.43311,
+        "lockedPct": 0.2659,
+        "lockedUsd": 1940095.29,
+        "source": {
+          "endpoint": "GET https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=solana%2Cjupiter-exchange-solana%2Cpyth-network%2Craydium%2Ckamino%2Cjito-governance-token%2Corca%2Cdrift-protocol%2Cmarinade%2Chelium%2Cbonk%2Cdogwifcoin&order=market_cap_desc&per_page=50&page=1&price_change_percentage=7d%2C30d",
+          "fetchedAt": "2026-12-07T02:09:31.833Z"
+        }
+      },
+      "unlockPace": {
+        "tokensPerDay": 0,
+        "measuredOverDays": 1,
+        "projected7dPctOfCirc": 0,
+        "projected30dPctOfCirc": 0,
+        "note": "Measured day-over-day change in CoinGecko circulating_supply."
+      },
+      "holders": {
+        "top10Pct": 0.5446,
+        "top1Pct": 0.2169,
+        "top1Address": "9Wiiyvy8zzbZmJwxevi5CHZKs2VSZW7fvJJjrixviLA6",
+        "top10": [
+          {
+            "rank": 1,
+            "address": "9Wiiyvy8zzbZmJwxevi5CHZKs2VSZW7fvJJjrixviLA6",
+            "amount": 216945030.709837,
+            "percentage": 21.6946,
+            "valueUsd": 1585133.71
+          },
+          {
+            "rank": 2,
+            "address": "5LZkATrLwHYCQj2YuVbjjgsDZzBk6YfL4pFQRJmtboT2",
+            "amount": 113798261.329791,
+            "percentage": 11.3799,
+            "valueUsd": 831480.03
+          },
+          {
+            "rank": 3,
+            "address": "Am8MAEorCMAKxphqjAz3Ff59NEwPm4W2eS3DQLi2B4hg",
+            "amount": 34814789.409519,
+            "percentage": 3.4815,
+            "valueUsd": 254378.25
+          },
+          {
+            "rank": 4,
+            "address": "6LY1JzAFVZsP2a2xKrtU6znQMQ5h4i7tocWdgrkZzkzF",
+            "amount": 30965048.113528,
+            "percentage": 3.0965,
+            "valueUsd": 226249.67
+          },
+          {
+            "rank": 5,
+            "address": "BmFdpraQhkiDQE6SnfG5omcA1VwzqfXrwtNYBwWTymy6",
+            "amount": 26523501.858624,
+            "percentage": 2.6524,
+            "valueUsd": 193797
+          },
+          {
+            "rank": 6,
+            "address": "5wHTJGeiVDpGDCFxkmGGxY2PG5WEVoNzKX8MzNBesKsd",
+            "amount": 26448624.055274,
+            "percentage": 2.6449,
+            "valueUsd": 193249.9
+          },
+          {
+            "rank": 7,
+            "address": "HPjkU5hUR1diprB6Uihqxtr5hkRaJXFEetGjkVyEmoUR",
+            "amount": 25695002.823273,
+            "percentage": 2.5695,
+            "valueUsd": 187743.48
+          },
+          {
+            "rank": 8,
+            "address": "2UL8hbNaoErAYNePqgQYPP9yDCDRZGWbzKW4krLqkhNL",
+            "amount": 24763483.700461,
+            "percentage": 2.4764,
+            "valueUsd": 180937.23
+          },
+          {
+            "rank": 9,
+            "address": "CLNEVwuSAiGsvPtE74yLhda4beNfd8qfZXVKkUcAJZDL",
+            "amount": 22432813.881996,
+            "percentage": 2.2433,
+            "valueUsd": 163907.92
+          },
+          {
+            "rank": 10,
+            "address": "DemTRm4sQbLxMywg9XST9TMYRmXfwNH6CCfiU4xb47kR",
+            "amount": 22257547.9,
+            "percentage": 2.2258,
+            "valueUsd": 162627.32
+          }
+        ],
+        "moving": [
+          {
+            "address": "5LZkATrLwHYCQj2YuVbjjgsDZzBk6YfL4pFQRJmtboT2",
+            "rank": 2,
+            "deltaTokens": -4647243.11,
+            "deltaPctOfHolding": -3.92
+          },
+          {
+            "address": "Am8MAEorCMAKxphqjAz3Ff59NEwPm4W2eS3DQLi2B4hg",
+            "rank": 3,
+            "deltaTokens": -95635.05,
+            "deltaPctOfHolding": -0.27
+          },
+          {
+            "address": "6LY1JzAFVZsP2a2xKrtU6znQMQ5h4i7tocWdgrkZzkzF",
+            "rank": 4,
+            "deltaTokens": 9510734.15,
+            "deltaPctOfHolding": 44.33
+          },
+          {
+            "address": "BmFdpraQhkiDQE6SnfG5omcA1VwzqfXrwtNYBwWTymy6",
+            "rank": 5,
+            "deltaTokens": 16219.23,
+            "deltaPctOfHolding": 0.06
+          },
+          {
+            "address": "2UL8hbNaoErAYNePqgQYPP9yDCDRZGWbzKW4krLqkhNL",
+            "rank": 8,
+            "deltaTokens": 1356986.37,
+            "deltaPctOfHolding": 5.8
+          }
+        ],
+        "source": {
+          "endpoint": "GET https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DriFtupJYLTosbwoN8koMbEYSx54aFAVLddWsbksjwg7/top_holders?holders=10",
+          "fetchedAt": "2026-12-07T02:10:11.650Z",
+          "error": null
+        },
+        "note": null
+      },
+      "rpcCrossCheck": {
+        "supply": {
+          "cgTotal": 1000000000,
+          "rpcTotal": 999997833.671303,
+          "diffPct": -0.0002,
+          "status": "match"
+        },
+        "top1Holder": null,
+        "rpcSupplyError": null,
+        "rpcLargestError": "HTTP 429 Too Many Requests",
+        "source": {
+          "supplyEndpoint": "POST https://api.mainnet-beta.solana.com getTokenSupply",
+          "largestEndpoint": "POST https://api.mainnet-beta.solana.com getTokenLargestAccounts",
+          "fetchedAt": "2026-12-07T02:10:11.832Z"
+        }
+      },
+      "window7d": {
+        "lockedPctOfMax": 26.59,
+        "projectedUnlockPctOfCirc": 0,
+        "top10Moving": 5
+      },
+      "window30d": {
+        "lockedPctOfMax": 26.59,
+        "projectedUnlockPctOfCirc": 0,
+        "top10Moving": 5
+      },
+      "alert": {
+        "level": "ELEVATED",
+        "moving": true,
+        "reason": "Top-10 holders control >=40% (54.5%)."
+      },
+      "outcomeDue": {
+        "date7d": "2026-12-14",
+        "date30d": "2027-01-06",
+        "checked7d": null,
+        "checked30d": null
+      }
+    },
+    {
+      "id": "marinade",
+      "symbol": "MNDE",
+      "name": "Marinade",
+      "mint": "MNDEFzGvMt87ueuHvVU9VcTqsAP5b3fTGPsHuuPA5ey",
+      "date": "2026-12-07",
+      "scannedAt": "2026-12-07T02:09:31.537Z",
+      "priceUsd": 0.01721919,
+      "marketCapUsd": 9408564,
+      "priceChange7dPct": -9.0106,
+      "priceChange30dPct": -24.3423,
+      "supply": {
+        "circulating": 546399977,
+        "total": 699996727.6217513,
+        "max": 1000000000,
+        "locked": 453600023,
+        "lockedPct": 0.4536,
+        "lockedUsd": 7810624.98,
+        "source": {
+          "endpoint": "GET https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=solana%2Cjupiter-exchange-solana%2Cpyth-network%2Craydium%2Ckamino%2Cjito-governance-token%2Corca%2Cdrift-protocol%2Cmarinade%2Chelium%2Cbonk%2Cdogwifcoin&order=market_cap_desc&per_page=50&page=1&price_change_percentage=7d%2C30d",
+          "fetchedAt": "2026-12-07T02:09:31.833Z"
+        }
+      },
+      "unlockPace": {
+        "tokensPerDay": 0,
+        "measuredOverDays": 1,
+        "projected7dPctOfCirc": 0,
+        "projected30dPctOfCirc": 0,
+        "note": "Measured day-over-day change in CoinGecko circulating_supply."
+      },
+      "holders": {
+        "top10Pct": 0.7199,
+        "top1Pct": 0.271,
+        "top1Address": "B56RWQGf9RFw7t8gxPzrRvk5VRmB5DoF94aLoJ25YtvG",
+        "top10": [
+          {
+            "rank": 1,
+            "address": "B56RWQGf9RFw7t8gxPzrRvk5VRmB5DoF94aLoJ25YtvG",
+            "amount": 189716232.89287606,
+            "percentage": 27.1024,
+            "valueUsd": 3247398.77
+          },
+          {
+            "rank": 2,
+            "address": "J5BEceL5z1EQ7JBqEFu4BfPN4PYCeQaW3GXrzXFfCzhs",
+            "amount": 117197586.9546973,
+            "percentage": 16.7426,
+            "valueUsd": 2006087.16
+          },
+          {
+            "rank": 3,
+            "address": "8PrhRaSgggvyfx23H2QHGiuYqZjTwVPCkPtCrq3aqp9n",
+            "amount": 50035396.53132882,
+            "percentage": 7.1479,
+            "valueUsd": 856462.74
+          },
+          {
+            "rank": 4,
+            "address": "344jPzUH4mK9iaCtWs7wWAuNwme4RPdTjTpW4PeGZTmm",
+            "amount": 30654345,
+            "percentage": 4.3792,
+            "valueUsd": 524714.63
+          },
+          {
+            "rank": 5,
+            "address": "AhEgQj1ZrTECK982fE8NfoGH1RzwTtw56f8fDMENGewF",
+            "amount": 28062227.92603633,
+            "percentage": 4.0089,
+            "valueUsd": 480345
+          },
+          {
+            "rank": 6,
+            "address": "CRAaTBo3BonaritUwZ7tuMWnHMBusG3pzSppznWD4Gjn",
+            "amount": 23331565.82295821,
+            "percentage": 3.3331,
+            "valueUsd": 399369.61
+          },
+          {
+            "rank": 7,
+            "address": "2SZ2TkuEJg3H79kFNLJ9Lg1g74VJiZLhHrJvmAnm49vw",
+            "amount": 18357370.646479096,
+            "percentage": 2.6225,
+            "valueUsd": 314225.63
+          },
+          {
+            "rank": 8,
+            "address": "2so7BVGAQNK2wB8ju8a85aMa2EZSuWbjssvTi5FqLvcV",
+            "amount": 16232309.4549275,
+            "percentage": 2.3189,
+            "valueUsd": 277850.67
+          },
+          {
+            "rank": 9,
+            "address": "79f2x3F8GuREJtHHWg6uwJ145PDuiVvbhyx33mk6j7DS",
+            "amount": 15833976.162022293,
+            "percentage": 2.262,
+            "valueUsd": 271032.34
+          },
+          {
+            "rank": 10,
+            "address": "ByXmPDEzK68zV2werup4fhhhUPwXDWD1PWBqkXEdbQyi",
+            "amount": 14491842.727936344,
+            "percentage": 2.0703,
+            "valueUsd": 248058.86
+          }
+        ],
+        "moving": [
+          {
+            "address": "ByXmPDEzK68zV2werup4fhhhUPwXDWD1PWBqkXEdbQyi",
+            "rank": 10,
+            "deltaTokens": -44115.24,
+            "deltaPctOfHolding": -0.3
+          }
+        ],
+        "source": {
+          "endpoint": "GET https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/MNDEFzGvMt87ueuHvVU9VcTqsAP5b3fTGPsHuuPA5ey/top_holders?holders=10",
+          "fetchedAt": "2026-12-07T02:10:18.244Z",
+          "error": null
+        },
+        "note": null
+      },
+      "rpcCrossCheck": {
+        "supply": {
+          "cgTotal": 699996727.6217513,
+          "rpcTotal": 699996727.6216986,
+          "diffPct": 0,
+          "status": "match"
+        },
+        "top1Holder": null,
+        "rpcSupplyError": null,
+        "rpcLargestError": "HTTP 429 Too Many Requests",
+        "source": {
+          "supplyEndpoint": "POST https://api.mainnet-beta.solana.com getTokenSupply",
+          "largestEndpoint": "POST https://api.mainnet-beta.solana.com getTokenLargestAccounts",
+          "fetchedAt": "2026-12-07T02:10:18.432Z"
+        }
+      },
+      "window7d": {
+        "lockedPctOfMax": 45.36,
+        "projectedUnlockPctOfCirc": 0,
+        "top10Moving": 1
+      },
+      "window30d": {
+        "lockedPctOfMax": 45.36,
+        "projectedUnlockPctOfCirc": 0,
+        "top10Moving": 1
+      },
+      "alert": {
+        "level": "ELEVATED",
+        "moving": true,
+        "reason": "Top-10 holders control >=40% (72.0%)."
+      },
+      "outcomeDue": {
+        "date7d": "2026-12-14",
+        "date30d": "2027-01-06",
+        "checked7d": null,
+        "checked30d": null
+      }
+    },
+    {
+      "id": "helium",
+      "symbol": "HNT",
+      "name": "Helium",
+      "mint": "hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux",
+      "date": "2026-12-07",
+      "scannedAt": "2026-12-07T02:09:31.537Z",
+      "priceUsd": 0.19371,
+      "marketCapUsd": 39971391,
+      "priceChange7dPct": -11.6606,
+      "priceChange30dPct": -32.1484,
+      "supply": {
+        "circulating": 206346145.38084543,
+        "total": 206346145.38084543,
+        "max": 223000000,
+        "locked": 16653854.619154572,
+        "lockedPct": 0.0747,
+        "lockedUsd": 3226018.18,
+        "source": {
+          "endpoint": "GET https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=solana%2Cjupiter-exchange-solana%2Cpyth-network%2Craydium%2Ckamino%2Cjito-governance-token%2Corca%2Cdrift-protocol%2Cmarinade%2Chelium%2Cbonk%2Cdogwifcoin&order=market_cap_desc&per_page=50&page=1&price_change_percentage=7d%2C30d",
+          "fetchedAt": "2026-12-07T02:09:31.833Z"
+        }
+      },
+      "unlockPace": {
+        "tokensPerDay": -38063.31,
+        "measuredOverDays": 1,
+        "projected7dPctOfCirc": -0.0013,
+        "projected30dPctOfCirc": -0.0055,
+        "note": "Measured day-over-day change in CoinGecko circulating_supply."
+      },
+      "holders": {
+        "top10Pct": 0.2815,
+        "top1Pct": 0.0432,
+        "top1Address": "fDoRQFLe9Gwj2LdMnqfNTA7k5WBCCbwywu8rzDJg6BR",
+        "top10": [
+          {
+            "rank": 1,
+            "address": "fDoRQFLe9Gwj2LdMnqfNTA7k5WBCCbwywu8rzDJg6BR",
+            "amount": 8923744.47511454,
+            "percentage": 4.3199,
+            "valueUsd": 1739873.08
+          },
+          {
+            "rank": 2,
+            "address": "9rnoVgXR4YLZ6nDARNGXH2b4pVAZDimeTFXPkTcRRzQk",
+            "amount": 8354465.30988069,
+            "percentage": 4.0443,
+            "valueUsd": 1628880.04
+          },
+          {
+            "rank": 3,
+            "address": "DMXdUn7YgQuvJv8dWwQSA5cH7jxYBkRXL1aw2sbqp2vu",
+            "amount": 5953932.39122578,
+            "percentage": 2.8823,
+            "valueUsd": 1160845.28
+          },
+          {
+            "rank": 4,
+            "address": "AdbyLbVzndJ3VVHPR3hx9iyJgCZ5eWhwuJwLQ8ZSZUTF",
+            "amount": 5745424.46902142,
+            "percentage": 2.7813,
+            "valueUsd": 1120192.24
+          },
+          {
+            "rank": 5,
+            "address": "AguTdjmW5SkhepT9qsKsj29SEqiVKsJchsap6Kma9i98",
+            "amount": 5280916.01635998,
+            "percentage": 2.5565,
+            "valueUsd": 1029626.48
+          },
+          {
+            "rank": 6,
+            "address": "C7AJF3dELEADEAMqsVexhuyEZfnHQSAgRdWbwjQbvQTk",
+            "amount": 4961286.43992594,
+            "percentage": 2.4017,
+            "valueUsd": 967307.92
+          },
+          {
+            "rank": 7,
+            "address": "J3AQTnobLXsaMGCRehjP7BPgN5Uwma2UiVZn4aaPieSq",
+            "amount": 4872536.08012393,
+            "percentage": 2.3588,
+            "valueUsd": 950004.16
+          },
+          {
+            "rank": 8,
+            "address": "HLRFLUjxV44EiSHCm8ki8imnoC6WSSv2mKotGd1CTE9v",
+            "amount": 4741417.07198688,
+            "percentage": 2.2953,
+            "valueUsd": 924439.73
+          },
+          {
+            "rank": 9,
+            "address": "5LZkATrLwHYCQj2YuVbjjgsDZzBk6YfL4pFQRJmtboT2",
+            "amount": 4702634.49331159,
+            "percentage": 2.2765,
+            "valueUsd": 916878.24
+          },
+          {
+            "rank": 10,
+            "address": "3B7XAQrLoEMDEGvX8569F9GRb9PcXXocJmj5wvhhei9z",
+            "amount": 4614789.20462927,
+            "percentage": 2.234,
+            "valueUsd": 899750.94
+          }
+        ],
+        "moving": [
+          {
+            "address": "5LZkATrLwHYCQj2YuVbjjgsDZzBk6YfL4pFQRJmtboT2",
+            "rank": 9,
+            "deltaTokens": 273779.5,
+            "deltaPctOfHolding": 6.18
+          },
+          {
+            "address": "3B7XAQrLoEMDEGvX8569F9GRb9PcXXocJmj5wvhhei9z",
+            "rank": 10,
+            "deltaTokens": -209424.08,
+            "deltaPctOfHolding": -4.34
+          }
+        ],
+        "source": {
+          "endpoint": "GET https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux/top_holders?holders=10",
+          "fetchedAt": "2026-12-07T02:10:24.880Z",
+          "error": null
+        },
+        "note": null
+      },
+      "rpcCrossCheck": {
+        "supply": {
+          "cgTotal": 206346145.38084543,
+          "rpcTotal": 206571946.47003323,
+          "diffPct": 0.1094,
+          "status": "match"
+        },
+        "top1Holder": null,
+        "rpcSupplyError": null,
+        "rpcLargestError": "HTTP 429 Too Many Requests",
+        "source": {
+          "supplyEndpoint": "POST https://api.mainnet-beta.solana.com getTokenSupply",
+          "largestEndpoint": "POST https://api.mainnet-beta.solana.com getTokenLargestAccounts",
+          "fetchedAt": "2026-12-07T02:10:25.057Z"
+        }
+      },
+      "window7d": {
+        "lockedPctOfMax": 7.47,
+        "projectedUnlockPctOfCirc": -0.13,
+        "top10Moving": 2
+      },
+      "window30d": {
+        "lockedPctOfMax": 7.47,
+        "projectedUnlockPctOfCirc": -0.55,
+        "top10Moving": 2
+      },
+      "alert": {
+        "level": "WATCH",
+        "moving": true,
+        "reason": "No threshold crossed."
+      },
+      "outcomeDue": {
+        "date7d": "2026-12-14",
+        "date30d": "2027-01-06",
+        "checked7d": null,
+        "checked30d": null
+      }
+    },
+    {
+      "id": "bonk",
+      "symbol": "BONK",
+      "name": "BONK",
+      "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "date": "2026-12-07",
+      "scannedAt": "2026-12-07T02:09:31.537Z",
+      "priceUsd": 0.0000019,
+      "marketCapUsd": 166918578,
+      "priceChange7dPct": -8.4601,
+      "priceChange30dPct": -33.1403,
+      "supply": {
+        "circulating": 87994262552984.53,
+        "total": 87994262552984.53,
+        "max": 87995282867000.55,
+        "locked": 1020314016.015625,
+        "lockedPct": 0,
+        "lockedUsd": 1938.6,
+        "source": {
+          "endpoint": "GET https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=solana%2Cjupiter-exchange-solana%2Cpyth-network%2Craydium%2Ckamino%2Cjito-governance-token%2Corca%2Cdrift-protocol%2Cmarinade%2Chelium%2Cbonk%2Cdogwifcoin&order=market_cap_desc&per_page=50&page=1&price_change_percentage=7d%2C30d",
+          "fetchedAt": "2026-12-07T02:09:31.833Z"
+        }
+      },
+      "unlockPace": {
+        "tokensPerDay": -426508.81,
+        "measuredOverDays": 1,
+        "projected7dPctOfCirc": 0,
+        "projected30dPctOfCirc": 0,
+        "note": "Measured day-over-day change in CoinGecko circulating_supply."
+      },
+      "holders": {
+        "top10Pct": 0.4078,
+        "top1Pct": 0.104,
+        "top1Address": "51yZyDSnec4xnUv7XLRVYcDyV4x3wUtzrDcRaYbmQU5j",
+        "top10": [
+          {
+            "rank": 1,
+            "address": "51yZyDSnec4xnUv7XLRVYcDyV4x3wUtzrDcRaYbmQU5j",
+            "amount": 9147095173273.732,
+            "percentage": 10.3951,
+            "valueUsd": 17337304.89
+          },
+          {
+            "rank": 2,
+            "address": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+            "amount": 8346946754592.07,
+            "percentage": 9.4858,
+            "valueUsd": 15820712.26
+          },
+          {
+            "rank": 3,
+            "address": "5LnceirzvTMr1Knv2gnw71iM96q35PEGeRZ7iRiXYzA7",
+            "amount": 5310783022158.614,
+            "percentage": 6.0354,
+            "valueUsd": 10066000.49
+          },
+          {
+            "rank": 4,
+            "address": "3B7XAQrLoEMDEGvX8569F9GRb9PcXXocJmj5wvhhei9z",
+            "amount": 2666259756970.93,
+            "percentage": 3.03,
+            "valueUsd": 5053599.8
+          },
+          {
+            "rank": 5,
+            "address": "8Mm46CsqxiyAputDUp2cXHg41HE3BfynTeMBDwzrMZQH",
+            "amount": 2598726344761.3096,
+            "percentage": 2.9533,
+            "valueUsd": 4925597.7
+          },
+          {
+            "rank": 6,
+            "address": "DDrxSAP14UxBJ9Xz2EaqM9WSTuavX6SuBNtsDpiVhGr6",
+            "amount": 2205333574888.82,
+            "percentage": 2.5062,
+            "valueUsd": 4179965.32
+          },
+          {
+            "rank": 7,
+            "address": "AVPKzX2QZ8E23SWR728yhMTnnqr9UjAZdgemfaE3qHg5",
+            "amount": 1781757000604.9482,
+            "percentage": 2.0249,
+            "valueUsd": 3377122.88
+          },
+          {
+            "rank": 8,
+            "address": "2Ejnns2Fd5gsZdFJbnkZmQEwbrgoiMc2ikKcS2z2Ps3e",
+            "amount": 1575398408820.14,
+            "percentage": 1.7903,
+            "valueUsd": 2985993.04
+          },
+          {
+            "rank": 9,
+            "address": "Am8MAEorCMAKxphqjAz3Ff59NEwPm4W2eS3DQLi2B4hg",
+            "amount": 1161560196293.16,
+            "percentage": 1.32,
+            "valueUsd": 2201608.59
+          },
+          {
+            "rank": 10,
+            "address": "1tjoQzWg21ceMAhyLVs4s2Zc1Pm27mLTcJ9EfEFu7km",
+            "amount": 1093922415477.8933,
+            "percentage": 1.2432,
+            "valueUsd": 2073408.67
+          }
+        ],
+        "moving": [
+          {
+            "address": "8Mm46CsqxiyAputDUp2cXHg41HE3BfynTeMBDwzrMZQH",
+            "rank": 5,
+            "deltaTokens": 154541492.97,
+            "deltaPctOfHolding": 0.01
+          },
+          {
+            "address": "Am8MAEorCMAKxphqjAz3Ff59NEwPm4W2eS3DQLi2B4hg",
+            "rank": 9,
+            "deltaTokens": 2462257262.09,
+            "deltaPctOfHolding": 0.21
+          }
+        ],
+        "source": {
+          "endpoint": "GET https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/top_holders?holders=10",
+          "fetchedAt": "2026-12-07T02:10:31.510Z",
+          "error": null
+        },
+        "note": null
+      },
+      "rpcCrossCheck": {
+        "supply": {
+          "cgTotal": 87994262552984.53,
+          "rpcTotal": 87994262552984.53,
+          "diffPct": 0,
+          "status": "match"
+        },
+        "top1Holder": null,
+        "rpcSupplyError": null,
+        "rpcLargestError": "HTTP 429 Too Many Requests",
+        "source": {
+          "supplyEndpoint": "POST https://api.mainnet-beta.solana.com getTokenSupply",
+          "largestEndpoint": "POST https://api.mainnet-beta.solana.com getTokenLargestAccounts",
+          "fetchedAt": "2026-12-07T02:10:31.693Z"
+        }
+      },
+      "window7d": {
+        "lockedPctOfMax": 0,
+        "projectedUnlockPctOfCirc": 0,
+        "top10Moving": 2
+      },
+      "window30d": {
+        "lockedPctOfMax": 0,
+        "projectedUnlockPctOfCirc": 0,
+        "top10Moving": 2
+      },
+      "alert": {
+        "level": "ELEVATED",
+        "moving": true,
+        "reason": "Top-10 holders control >=40% (40.8%)."
+      },
+      "outcomeDue": {
+        "date7d": "2026-12-14",
+        "date30d": "2027-01-06",
+        "checked7d": null,
+        "checked30d": null
+      }
+    },
+    {
+      "id": "dogwifcoin",
+      "symbol": "WIF",
+      "name": "dogwifhat",
+      "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+      "date": "2026-12-07",
+      "scannedAt": "2026-12-07T02:09:31.537Z",
+      "priceUsd": 0.129331,
+      "marketCapUsd": 129191901,
+      "priceChange7dPct": -6.3238,
+      "priceChange30dPct": -21.8917,
+      "supply": {
+        "circulating": 998926392,
+        "total": 998926392,
+        "max": 998926392,
+        "locked": 0,
+        "lockedPct": 0,
+        "lockedUsd": 0,
+        "source": {
+          "endpoint": "GET https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=solana%2Cjupiter-exchange-solana%2Cpyth-network%2Craydium%2Ckamino%2Cjito-governance-token%2Corca%2Cdrift-protocol%2Cmarinade%2Chelium%2Cbonk%2Cdogwifcoin&order=market_cap_desc&per_page=50&page=1&price_change_percentage=7d%2C30d",
+          "fetchedAt": "2026-12-07T02:09:31.833Z"
+        }
+      },
+      "unlockPace": {
+        "tokensPerDay": 0,
+        "measuredOverDays": 1,
+        "projected7dPctOfCirc": 0,
+        "projected30dPctOfCirc": 0,
+        "note": "Measured day-over-day change in CoinGecko circulating_supply."
+      },
+      "holders": {
+        "top10Pct": 0.4483,
+        "top1Pct": 0.1761,
+        "top1Address": "51yZyDSnec4xnUv7XLRVYcDyV4x3wUtzrDcRaYbmQU5j",
+        "top10": [
+          {
+            "rank": 1,
+            "address": "51yZyDSnec4xnUv7XLRVYcDyV4x3wUtzrDcRaYbmQU5j",
+            "amount": 175887378.238713,
+            "percentage": 17.6092,
+            "valueUsd": 22684607.16
+          },
+          {
+            "rank": 2,
+            "address": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+            "amount": 109101533.702538,
+            "percentage": 10.9229,
+            "valueUsd": 14071080.36
+          },
+          {
+            "rank": 3,
+            "address": "CMivUnnbDHxLq9ChV1bSuiQE5ycZf6JVvFFDePMHhHYK",
+            "amount": 40000013.141598,
+            "percentage": 4.0047,
+            "valueUsd": 5158895.39
+          },
+          {
+            "rank": 4,
+            "address": "CBEADkb8TZAXHjVE3zwad4L995GZE7rJcacJ7asebkVG",
+            "amount": 23126383.660642,
+            "percentage": 2.3153,
+            "valueUsd": 2982663.87
+          },
+          {
+            "rank": 5,
+            "address": "AVPKzX2QZ8E23SWR728yhMTnnqr9UjAZdgemfaE3qHg5",
+            "amount": 22582375.303169,
+            "percentage": 2.2609,
+            "valueUsd": 2912501.84
+          },
+          {
+            "rank": 6,
+            "address": "3gd3dqgtJ4jWfBfLYTX67DALFetjc5iS72sCgRhCkW2u",
+            "amount": 17049135.538647,
+            "percentage": 1.7069,
+            "valueUsd": 2198866.95
+          },
+          {
+            "rank": 7,
+            "address": "EFE3j1pcSP1paUzA86zW7989ZjsFP2J7ginyUqo4ewqR",
+            "amount": 16482513.877564,
+            "percentage": 1.6502,
+            "valueUsd": 2125788.42
+          },
+          {
+            "rank": 8,
+            "address": "DCCkmmxPBS7MydoLZpNwr9NuxEdRr2UFkqr8sh9KT131",
+            "amount": 15751463.994171,
+            "percentage": 1.577,
+            "valueUsd": 2031503.21
+          },
+          {
+            "rank": 9,
+            "address": "3LzmBquLMap6ak2ofyeDbH99VhJ84k336RJzkLBwq3b1",
+            "amount": 13947896.040927,
+            "percentage": 1.3964,
+            "valueUsd": 1798892.82
+          },
+          {
+            "rank": 10,
+            "address": "5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",
+            "amount": 13836458.306117,
+            "percentage": 1.3853,
+            "valueUsd": 1784520.44
+          }
+        ],
+        "moving": [
+          {
+            "address": "CBEADkb8TZAXHjVE3zwad4L995GZE7rJcacJ7asebkVG",
+            "rank": 4,
+            "deltaTokens": -1839227.87,
+            "deltaPctOfHolding": -7.37
+          },
+          {
+            "address": "AVPKzX2QZ8E23SWR728yhMTnnqr9UjAZdgemfaE3qHg5",
+            "rank": 5,
+            "deltaTokens": -222646,
+            "deltaPctOfHolding": -0.98
+          },
+          {
+            "address": "DCCkmmxPBS7MydoLZpNwr9NuxEdRr2UFkqr8sh9KT131",
+            "rank": 8,
+            "deltaTokens": 287256.86,
+            "deltaPctOfHolding": 1.86
+          },
+          {
+            "address": "3LzmBquLMap6ak2ofyeDbH99VhJ84k336RJzkLBwq3b1",
+            "rank": 9,
+            "deltaTokens": -348361.47,
+            "deltaPctOfHolding": -2.44
+          },
+          {
+            "address": "5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",
+            "rank": 10,
+            "deltaTokens": -256753.87,
+            "deltaPctOfHolding": -1.82
+          }
+        ],
+        "source": {
+          "endpoint": "GET https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/top_holders?holders=10",
+          "fetchedAt": "2026-12-07T02:10:38.143Z",
+          "error": null
+        },
+        "note": null
+      },
+      "rpcCrossCheck": {
+        "supply": {
+          "cgTotal": 998926392,
+          "rpcTotal": 998836245.240349,
+          "diffPct": -0.009,
+          "status": "match"
+        },
+        "top1Holder": null,
+        "rpcSupplyError": null,
+        "rpcLargestError": "HTTP 429 Too Many Requests",
+        "source": {
+          "supplyEndpoint": "POST https://api.mainnet-beta.solana.com getTokenSupply",
+          "largestEndpoint": "POST https://api.mainnet-beta.solana.com getTokenLargestAccounts",
+          "fetchedAt": "2026-12-07T02:10:38.324Z"
+        }
+      },
+      "window7d": {
+        "lockedPctOfMax": 0,
+        "projectedUnlockPctOfCirc": 0,
+        "top10Moving": 5
+      },
+      "window30d": {
+        "lockedPctOfMax": 0,
+        "projectedUnlockPctOfCirc": 0,
+        "top10Moving": 5
+      },
+      "alert": {
+        "level": "ELEVATED",
+        "moving": true,
+        "reason": "Top-10 holders control >=40% (44.8%)."
+      },
+      "outcomeDue": {
+        "date7d": "2026-12-14",
+        "date30d": "2027-01-06",
+        "checked7d": null,
+        "checked30d": null
+      }
+    }
+  ]
+}
