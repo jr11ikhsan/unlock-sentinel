@@ -9,7 +9,7 @@ Built for the **CoinGecko API × Superteam Long Tail hackathon** (AI Agents trac
 - **Live demo (static snapshot, always up even if the server dies):** https://jr11ikhsan.github.io/unlock-sentinel/
 - **Daily brief:** [`briefs/`](briefs/) · **Raw scan data:** [`data/`](data/) · **Decision log:** [`data/decision-log.jsonl`](data/decision-log.jsonl)
 
-> This is **not** a reskin of the CoinGecko Builder Kit, not a new-pool scout, and not a PASS/FAIL verdict machine. It watches established tokens and the *future* calendar — the opposite end of the market from new-pool risk tools.
+> This is **not** a reskin of the CoinGecko Builder Kit, not a new-pool scout, and not a PASS/FAIL verdict machine. It watches established tokens and the *future* pressure window (measured, not a calendar) — the opposite end of the market from new-pool risk tools.
 
 ## What works today (demo-able claims only)
 
@@ -40,7 +40,7 @@ The Kit's reference recipes are a 24/7 market agent (news + movers linked to a w
 |---|---|---|---|---|---|---|---|
 | JUP | HIGH (+ moving holders) | **TRIM / HEDGE** | 66.8% | $1,417,389,352 | 64.7% | 0.00% | match |
 | RAY | HIGH (+ moving holders) | **TRIM / HEDGE** | 51.4% | $350,594,899 | 82.8% | 0.00% | match |
-| PYTH | ELEVATED | HOLD + WATCH | 21.2% | $89,788,624 | 45.7% | 0.00% | match |
+| PYTH | ELEVATED | HOLD + WATCH | 21.3% | $89,788,624 | 45.7% | 0.00% | match |
 | KMNO | ELEVATED | HOLD + WATCH | 38.4% | $73,525,536 | 52.4% | 3.67% | match |
 | JTO | ELEVATED | HOLD + WATCH | 44.8% | $71,671,212 | 49.5% | 2.01% | **CONFLICT** |
 | ORCA | ELEVATED | HOLD + WATCH | 39.2% | $42,846,991 | 62.2% | 0.00% | match |

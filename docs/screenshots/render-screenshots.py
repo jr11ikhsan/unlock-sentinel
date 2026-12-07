@@ -8,12 +8,23 @@ rendered from the live site's real files, not a screen capture (headless
 screen capture is blocked in this build VM).
 """
 import json, os
+from decimal import Decimal, ROUND_HALF_UP
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = os.path.expanduser("~/workspace/hackathon-long-tail/unlock-sentinel")
 SCAN = json.load(open(os.path.join(ROOT, "data/scan-2026-12-07.json")))
 OUT = os.path.join(ROOT, "docs/screenshots")
 os.makedirs(OUT, exist_ok=True)
+
+def pct1(x):
+    """One decimal, exactly like the demo site's JS Number.toFixed(1).
+
+    JS does the float multiply first (0.2125*100 -> the double 21.25 exactly)
+    and then rounds the double's exact value half-up. So: multiply in float,
+    then quantize the *exact binary value* of the product with Decimal.
+    (Decimal(str(...)) would give HNT top-10 as 28.2% while the site shows
+    28.1%; plain Python %.1f would give PYTH locked as 21.2% vs 21.3%.)"""
+    return str(Decimal(x * 100).quantize(Decimal("0.1"), rounding=ROUND_HALF_UP))
 
 def font(sz, bold=False):
     p = "/usr/share/fonts/truetype/dejavu/DejaVuSans%s.ttf" % ("-Bold" if bold else "")
@@ -45,8 +56,8 @@ for t in SCAN["tokens"]:
         t["alert"]["level"] + (" +MOVING" if t["holders"]["moving"] else ""),
         dec["action"],
         "$%.4f" % t["priceUsd"] if t["priceUsd"] >= 0.01 else "$%.6f" % t["priceUsd"],
-        "%.1f%% ($%s)" % (t["supply"]["lockedPct"] * 100, f"{t['supply']['lockedUsd']:,.0f}"),
-        "%.1f%%" % (t["holders"]["top10Pct"] * 100) if t["holders"]["top10Pct"] is not None else "n/a",
+        f"{pct1(t['supply']['lockedPct'])}% (${t['supply']['lockedUsd']:,.0f})",
+        pct1(t["holders"]["top10Pct"]) + "%" if t["holders"]["top10Pct"] is not None else "n/a",
         "%.2f%%" % (proj * 100) if proj is not None else "unknown",
         rc,
     ])
