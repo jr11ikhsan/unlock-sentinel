@@ -55,3 +55,46 @@ Struktur pemenang (riset): 0:00–0:15 one-liner; 0:15–2:00 satu happy path li
 - **P2 selesai (5/5):** P2-1 Limitations (UI + README); P2-2 risiko per token (USD INFERRED + konteks harga + invalidasi); P2-3 `npm run demo` jalur judge tanpa key (mode replay-API penuh tidak dibuat — tidak ada cached response); P2-4 screenshot cross-check JTO CONFLICT; P2-5 "Why Solana" satu kalimat.
 - **Sisa yang belum:** (a) re-cut video scene 1 + angka scan terbaru — butuh skrip build video / re-record dari desktop bernetwork, bukan dari VM ini; (b) draf X belum diposting — butuh tap Ikhsan + posting dari @SelandraPutri (login X otomatis dilarang); (c) submit Earn — **bukan bagian tugas ini**: butuh login Turnstile + Google oleh Ikhsan sendiri (tugas browser c76ddf88 menunggu dia).
 - **Kesiapan submit: SIAP (dengan catatan).** Semua P0 selesai; P1/P2 selesai kecuali re-cut video (stretch) dan posting X (opsional). Yang masih kurang sebelum submit: Ikhsan menyelesaikan login Turnstile + Google di tugas browser yang menunggu, lalu parent mengisi form dari SUBMISSION-TEXT.md yang sudah diperbarui. Target submit tetap 14 Des 2026; deadline 15 Des 2026 23:59 UTC.
+
+## Addendum — verifikasi independen + P0-7 (2026-12-08 ~00:05 WIB, agen kedua)
+
+**Koreksi atas VONIS di atas:** yang selesai adalah P0-1 s.d. P0-6 (6 item).
+P0-7 TIDAK dikerjakan dalam ronde sibling — hasilnya di bawah, dan statusnya
+**pertanyaan terbuka**, bukan selesai.
+
+- **P0-7 (status key Analyst) — PERTANYAAN TERBUKA untuk Ikhsan.** Key
+  live-terverifikasi via `GET /key` 2026-12-07 (nilai key TIDAK dibaca /
+  dicetak / disalin ke mana pun): `plan: "Other"`, 500 req/min, kredit bulanan
+  500.000, terpakai 6.632 / sisa 493.368. Angkanya cocok dengan spek key
+  complimentary Long Tail (500k calls, 500 RPM), TETAPI field `plan` terbaca
+  "Other" — bukan "Analyst" — dan `/key` tidak menunjukkan expiry. Dari bukti
+  ini TIDAK bisa dipastikan apakah key ini key complimentary Long Tail atau
+  key Pro lain, dan apakah masih ada langkah klaim sebelum **12 Des 23:59 UTC**.
+  Ikhsan wajib konfirmasi di dashboard CoinGecko / email konfirmasi claim
+  sebelum tenggat itu. Scan harian tetap jalan (Actions sukses 5, 6, 7 Des),
+  jadi entri fungsional apa pun jawabannya.
+- **Verifikasi independen (second pair of eyes) atas klaim ronde sibling:**
+  sweep secret `git log --all -p` 0 hit (4 pola) — cocok; repo publik +
+  Pages `status: built` via `gh api` — cocok; situs demo ter-fetch hidup
+  (crawl 2026-12-07 16:52 UTC, tabel scan 7 Des + 2 chart) — cocok; video
+  YouTube terbuka, judul + deskripsi (link demo + repo) cocok; Actions run
+  47610746123 (6 Des) + 47733643544 (7 Des) terverifikasi `success` via
+  `gh api`; `npm run demo` + `npm run outcome` jalan bersih ("no due windows
+  yet"); `npm run daily` exit 0 di salinan /tmp (tanpa `.env`, key via env
+  proses saja; salinan dihapus sesudahnya — repo asli tidak tersentuh).
+  Catatan: `curl` dari VM ini diblokir egress proxy (403), jadi cek link
+  memakai `gh api` + fetch halaman, bukan curl.
+- **Perbaikan susulan dalam commit ini (lokal, belum push):**
+  (a) `src/render.js` — fallback tabel Decisions & risk ke `unlockPace`
+  (sudah masuk HEAD via commit sibling 5dcbbdb; terverifikasi di
+  `HEAD:docs/index.html`: SOL 3,53% ~$1.284.195.231, KMNO 3,67%, JTO 2,01%);
+  (b) `docs/screenshots/render-screenshots.py` — helper `pct1()` meniru
+  persis `toFixed(1)` JS (sebelumnya PYTH 21,2% vs situs 21,3%, lalu HNT
+  top-10 28,2% vs 28,1%); PNG di-regenerate, ke-12 token kini cocok dengan
+  situs digit per digit; (c) README — frasa "the *future* calendar" menjadi
+  "the *future* pressure window (measured, not a calendar)"; PYTH 21,2% →
+  21,3% di tabel Latest scan.
+- **Catatan push:** commit sibling 5dcbbdb + 9fecf41 SUDAH di-push ke
+  `origin/main` oleh ronde sibling (remote HEAD terverifikasi 9fecf41).
+  Commit susulan ini dibuat LOKAL saja, tanpa push — push berikutnya
+  diputuskan Ikhsan bersama submit.
