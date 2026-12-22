@@ -193,6 +193,17 @@
           "top10_pct": null,
           "top10": [],
           "level": "WATCH"
+        },
+        {
+          "date": "2026-12-22",
+          "circulating_supply": 595968042.691594,
+          "total_supply": 639676891.8854175,
+          "max_supply": null,
+          "price_usd": 56.62,
+          "locked_pct": 0.0683,
+          "top10_pct": null,
+          "top10": [],
+          "level": "WATCH"
         }
       ]
     },
@@ -1593,6 +1604,88 @@
               "amount": 67300002,
               "percentage": 0.9808,
               "valueUsd": 13141652.85
+            }
+          ],
+          "level": "HIGH"
+        },
+        {
+          "date": "2026-12-22",
+          "circulating_supply": 3401817312.34,
+          "total_supply": 6861485397.352758,
+          "max_supply": 10000000000,
+          "price_usd": 0.184749,
+          "locked_pct": 0.6598,
+          "top10_pct": 0.6475,
+          "top10": [
+            {
+              "rank": 1,
+              "address": "EXJHiMkj6NRFDfhWBMKccHNwdSpCT7tdvQeRf87yHm6T",
+              "amount": 1700000000.10888,
+              "percentage": 24.776,
+              "valueUsd": 314109621.23
+            },
+            {
+              "rank": 2,
+              "address": "61aq585V8cR2sZBeawJFt2NPqmN7zDi1sws4KLs5xHXV",
+              "amount": 1682700001.58308,
+              "percentage": 24.5238,
+              "valueUsd": 310913094.18
+            },
+            {
+              "rank": 3,
+              "address": "6tZT9AUcQn4iHMH79YZEXSy55kDLQ4VbA3PMtfLVNsFX",
+              "amount": 204560291.003664,
+              "percentage": 2.9813,
+              "valueUsd": 37796679.72
+            },
+            {
+              "rank": 4,
+              "address": "FVhQ3QHvXudWSdGix2sdcG47YmrmUxRhf3KCBmiKfekf",
+              "amount": 173404950.752821,
+              "percentage": 2.5272,
+              "valueUsd": 32040096.12
+            },
+            {
+              "rank": 5,
+              "address": "6DByueU46di4eSLW19Q5dg3oCBGL4knENTtHqVxrWA3P",
+              "amount": 159890361,
+              "percentage": 2.3303,
+              "valueUsd": 29543000.43
+            },
+            {
+              "rank": 6,
+              "address": "Any5gL74oUQy9Psb3goym9STaYMau4CMrTkryS37T7iz",
+              "amount": 130282971.024728,
+              "percentage": 1.8988,
+              "valueUsd": 24072432.16
+            },
+            {
+              "rank": 7,
+              "address": "CbU4oSFCk8SVgW23NLvb5BwctvWcZZHfxRD6HudP8gAo",
+              "amount": 126376933.041118,
+              "percentage": 1.8418,
+              "valueUsd": 23350712.1
+            },
+            {
+              "rank": 8,
+              "address": "CPZmKkAhD2wv1Z21EUZvdH8ZeSD13geAnSfyVBwcW8XK",
+              "amount": 103869516.852063,
+              "percentage": 1.5138,
+              "valueUsd": 19192008.58
+            },
+            {
+              "rank": 9,
+              "address": "6wsjaQTidXNqmPDw4st2yMtFmTk7yyBEox5SydFQeJe7",
+              "amount": 94414767.978779,
+              "percentage": 1.376,
+              "valueUsd": 17445051.18
+            },
+            {
+              "rank": 10,
+              "address": "3gd3dqgtJ4jWfBfLYTX67DALFetjc5iS72sCgRhCkW2u",
+              "amount": 67300002,
+              "percentage": 0.9808,
+              "valueUsd": 12435045.96
             }
           ],
           "level": "HIGH"
@@ -2999,6 +3092,88 @@
             }
           ],
           "level": "ELEVATED"
+        },
+        {
+          "date": "2026-12-22",
+          "circulating_supply": 7874957690.615168,
+          "total_supply": 10000000000,
+          "max_supply": 10000000000,
+          "price_usd": 0.03948108,
+          "locked_pct": 0.2125,
+          "top10_pct": 0.451,
+          "top10": [
+            {
+              "rank": 1,
+              "address": "5WumPYv4jDPRqWjWr3EeybLczpcohHrMPShK9WQ85qfY",
+              "amount": 1272181368.132316,
+              "percentage": 12.7219,
+              "valueUsd": 50188121.75
+            },
+            {
+              "rank": 2,
+              "address": "9HwAxuuowYi3396rfUPk2dFzGvB1H87i8oC2BkEcR4QD",
+              "amount": 584610336.001007,
+              "percentage": 5.8461,
+              "valueUsd": 23063138.21
+            },
+            {
+              "rank": 3,
+              "address": "Ffz4sGA4ZM5i5s6dgP4oHNUoc5q4pEV3gTarULYcjc2Q",
+              "amount": 574885828.362834,
+              "percentage": 5.7489,
+              "valueUsd": 22679502.05
+            },
+            {
+              "rank": 4,
+              "address": "8m5Aj17QvyLXuS747LEWMhoQ7gWrSNXia2ZfpBK4C5za",
+              "amount": 470413320.975575,
+              "percentage": 4.7042,
+              "valueUsd": 18558015.09
+            },
+            {
+              "rank": 5,
+              "address": "E294htaeagKoGLJmCpr4gkJF3B4uUEnTcq7kExX7WJGM",
+              "amount": 452274487.155953,
+              "percentage": 4.5228,
+              "valueUsd": 17842430.01
+            },
+            {
+              "rank": 6,
+              "address": "5cz3Jz3QnDmTsQiw5MwkfV9tq4zf2yCzWcH7tXq5BxCw",
+              "amount": 342145831.999166,
+              "percentage": 3.4215,
+              "valueUsd": 13497805.5
+            },
+            {
+              "rank": 7,
+              "address": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+              "amount": 240000000,
+              "percentage": 2.4,
+              "valueUsd": 9468106.92
+            },
+            {
+              "rank": 8,
+              "address": "3Fy5oFavnWzTZ8YRBhZkyT3ioKtBSDVVxFkbSPefJHyF",
+              "amount": 206798672.086123,
+              "percentage": 2.068,
+              "valueUsd": 8158299.75
+            },
+            {
+              "rank": 9,
+              "address": "3gd3dqgtJ4jWfBfLYTX67DALFetjc5iS72sCgRhCkW2u",
+              "amount": 186508243.497,
+              "percentage": 1.8651,
+              "valueUsd": 7357833.3
+            },
+            {
+              "rank": 10,
+              "address": "HTyLUKeseSzwb5wk1qXPMZUgi857BUfgH36KRL98EUzn",
+              "amount": 180000000,
+              "percentage": 1.8,
+              "valueUsd": 7101080.19
+            }
+          ],
+          "level": "ELEVATED"
         }
       ]
     },
@@ -4399,6 +4574,88 @@
               "amount": 2708601.519514,
               "percentage": 0.488,
               "valueUsd": 3441725.44
+            }
+          ],
+          "level": "HIGH"
+        },
+        {
+          "date": "2026-12-22",
+          "circulating_supply": 270093440.261266,
+          "total_supply": 554997234.690859,
+          "max_supply": 555000000,
+          "price_usd": 1.18,
+          "locked_pct": 0.5133,
+          "top10_pct": 0.8296,
+          "top10": [
+            {
+              "rank": 1,
+              "address": "8pFhUqCU7Fkxfg2DLytRDf7a9oK4XGtN92PrYwtVQc6G",
+              "amount": 282662120.307711,
+              "percentage": 50.9304,
+              "valueUsd": 333637222.53
+            },
+            {
+              "rank": 2,
+              "address": "DdHDoz94o2WJmD9myRobHCwtx1bESpHTd4SSPe6VEZaz",
+              "amount": 89831829.287097,
+              "percentage": 16.186,
+              "valueUsd": 106032042.73
+            },
+            {
+              "rank": 3,
+              "address": "4qD717qKoj3Sm8YfHMSR7tSKjWn5An817nArA6nGdcUR",
+              "amount": 45215023.438895,
+              "percentage": 8.1469,
+              "valueUsd": 53369071.24
+            },
+            {
+              "rank": 4,
+              "address": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+              "amount": 16000000,
+              "percentage": 2.8829,
+              "valueUsd": 18885429.55
+            },
+            {
+              "rank": 5,
+              "address": "GThUX1Atko4tqhN2NaiTazWSeFWMuiUvfFnyJyUghFMJ",
+              "amount": 8866976.406798,
+              "percentage": 1.5977,
+              "valueUsd": 10466041.14
+            },
+            {
+              "rank": 6,
+              "address": "5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",
+              "amount": 4341730.690485,
+              "percentage": 0.7823,
+              "valueUsd": 5124715.57
+            },
+            {
+              "rank": 7,
+              "address": "3gd3dqgtJ4jWfBfLYTX67DALFetjc5iS72sCgRhCkW2u",
+              "amount": 3851040.961646,
+              "percentage": 0.6939,
+              "valueUsd": 4545535.17
+            },
+            {
+              "rank": 8,
+              "address": "CBEADkb8TZAXHjVE3zwad4L995GZE7rJcacJ7asebkVG",
+              "amount": 3824617.267797,
+              "percentage": 0.6891,
+              "valueUsd": 4514346.25
+            },
+            {
+              "rank": 9,
+              "address": "EFE3j1pcSP1paUzA86zW7989ZjsFP2J7ginyUqo4ewqR",
+              "amount": 3111924.146918,
+              "percentage": 0.5607,
+              "valueUsd": 3673126.52
+            },
+            {
+              "rank": 10,
+              "address": "C5oqy6eer5yxbnbMsmZ7fAhRYqWhy1FJxGRfXwtXdBQA",
+              "amount": 2708601.519514,
+              "percentage": 0.488,
+              "valueUsd": 3197068.95
             }
           ],
           "level": "HIGH"
@@ -5805,6 +6062,88 @@
             }
           ],
           "level": "ELEVATED"
+        },
+        {
+          "date": "2026-12-22",
+          "circulating_supply": 6270548350,
+          "total_supply": 9999954213.02488,
+          "max_supply": 10000000000,
+          "price_usd": 0.01549909,
+          "locked_pct": 0.3729,
+          "top10_pct": 0.5224,
+          "top10": [
+            {
+              "rank": 1,
+              "address": "GvXkGJiAnGv9wBW6XTD9ALYNFWsjJhQ4aA3NBbAEiRVU",
+              "amount": 1989505884.409367,
+              "percentage": 19.8951,
+              "valueUsd": 30855296.61
+            },
+            {
+              "rank": 2,
+              "address": "Ec6MuWtpvFcVyMsp7vipKCg1CMkKrWHZpWPdnJF16G57",
+              "amount": 567796182.890136,
+              "percentage": 5.678,
+              "valueUsd": 8805965.23
+            },
+            {
+              "rank": 3,
+              "address": "8civ8uAA4RMY8Ho6DmJzgatAqutsRDL4hkmmCXtxZ8ew",
+              "amount": 565681470.000001,
+              "percentage": 5.6568,
+              "valueUsd": 8773168.09
+            },
+            {
+              "rank": 4,
+              "address": "4x3uU27N1cfmBx8JerY13ZzdNxgmgQdiZUSFZQHbhe1B",
+              "amount": 400000001,
+              "percentage": 4,
+              "valueUsd": 6203610.04
+            },
+            {
+              "rank": 5,
+              "address": "4uD7K6KCFfAWoeJVeDKk2V5fuRd8X4Y926cAqeoAhD8N",
+              "amount": 367000001.000001,
+              "percentage": 3.67,
+              "valueUsd": 5691812.21
+            },
+            {
+              "rank": 6,
+              "address": "6EyjmmTYdAEyoLN1eTynuGvQPRq8mR4HKrW9uBqWqi7N",
+              "amount": 333333333,
+              "percentage": 3.3333,
+              "valueUsd": 5169675.01
+            },
+            {
+              "rank": 7,
+              "address": "G2VtFJ9P5P7qjz5bcfwVQw6DGJ2sYBUTXf7npQy5PZ2R",
+              "amount": 328390935.0019,
+              "percentage": 3.2839,
+              "valueUsd": 5093023.24
+            },
+            {
+              "rank": 8,
+              "address": "Ad29ikw7DwEEbFTW6LEDVNC3cxGrNdsY4r276FAeT1Dt",
+              "amount": 255251141.297361,
+              "percentage": 2.5525,
+              "valueUsd": 3958696.35
+            },
+            {
+              "rank": 9,
+              "address": "6AapP9rsXMsNTJEMbKUatmzLeYwkZSJWd84c6PLBJNvK",
+              "amount": 240000001,
+              "percentage": 2.4,
+              "valueUsd": 3722166.03
+            },
+            {
+              "rank": 10,
+              "address": "G9bARD4KGGgt7dJRWQf9PTz69ndQJKkEJdg3c6NXGmTD",
+              "amount": 177083673.356444,
+              "percentage": 1.7708,
+              "valueUsd": 2746395.13
+            }
+          ],
+          "level": "ELEVATED"
         }
       ]
     },
@@ -7205,6 +7544,88 @@
               "amount": 21243843.82036372,
               "percentage": 2.1562,
               "valueUsd": 3158224.82
+            }
+          ],
+          "level": "ELEVATED"
+        },
+        {
+          "date": "2026-12-22",
+          "circulating_supply": 552301150.4,
+          "total_supply": 1000000000,
+          "max_supply": null,
+          "price_usd": 0.136322,
+          "locked_pct": 0.4477,
+          "top10_pct": 0.5315,
+          "top10": [
+            {
+              "rank": 1,
+              "address": "5eosrve6LktMZgVNszYzebgmmC7BjLK8NoWyRQtcmGTF",
+              "amount": 210153972.5667228,
+              "percentage": 21.3306,
+              "valueUsd": 28607936.47
+            },
+            {
+              "rank": 2,
+              "address": "ESnLXehGeReTRw3WxxEZwB4u2C9gAe8dMbob8Q4gm9Yg",
+              "amount": 58959221.29357479,
+              "percentage": 5.9843,
+              "valueUsd": 8026027.95
+            },
+            {
+              "rank": 3,
+              "address": "5SybwTvGno6SBApbGinXyLqhnPzs47aaBG4PShyPT8ey",
+              "amount": 55289457.37276495,
+              "percentage": 5.6119,
+              "valueUsd": 7526468.64
+            },
+            {
+              "rank": 4,
+              "address": "7r5xFtcJZpc8vtzBCc1S9ooR2xadHt1jcT8HiH23a1x1",
+              "amount": 43039906.89162722,
+              "percentage": 4.3685,
+              "valueUsd": 5858956.21
+            },
+            {
+              "rank": 5,
+              "address": "CG7zgxQCJqkknc53GXJNAka7S9u2hQTeNFqhfcjRpNE2",
+              "amount": 38251167.12710705,
+              "percentage": 3.8825,
+              "valueUsd": 5207072.44
+            },
+            {
+              "rank": 6,
+              "address": "MbzL6v1mDkF8QW6r9TJKV6eaiYSf6MNtpVei2ciFQHN",
+              "amount": 27517538.16652711,
+              "percentage": 2.793,
+              "valueUsd": 3745920.07
+            },
+            {
+              "rank": 7,
+              "address": "6pVyMqt1j4Dvq9sB781Sp6uBBFzshGTgRA8K4zDPhskp",
+              "amount": 26372573.981657214,
+              "percentage": 2.6768,
+              "valueUsd": 3590057.86
+            },
+            {
+              "rank": 8,
+              "address": "3gd3dqgtJ4jWfBfLYTX67DALFetjc5iS72sCgRhCkW2u",
+              "amount": 21521562.52869552,
+              "percentage": 2.1844,
+              "valueUsd": 2929697.15
+            },
+            {
+              "rank": 9,
+              "address": "Bg2EoEgUngcVmfcaYq1f6EJ3EKaXz6MVmWgQJDuE7ji6",
+              "amount": 21339737.57973863,
+              "percentage": 2.166,
+              "valueUsd": 2904945.6
+            },
+            {
+              "rank": 10,
+              "address": "jjCAwuuNpJCNMLAanpwgJZ6cdXzLPXe2GfD6TaDQBXt",
+              "amount": 21239797.99450145,
+              "percentage": 2.1558,
+              "valueUsd": 2891340.97
             }
           ],
           "level": "ELEVATED"
@@ -8611,6 +9032,88 @@
             }
           ],
           "level": "ELEVATED"
+        },
+        {
+          "date": "2026-12-22",
+          "circulating_supply": 60798723.992879,
+          "total_supply": 74999492.329969,
+          "max_supply": 100000000,
+          "price_usd": 0.930975,
+          "locked_pct": 0.392,
+          "top10_pct": 0.611,
+          "top10": [
+            {
+              "rank": 1,
+              "address": "GwH3Hiv5mACLX3ufTw1pFsrhSPon5tdw252DBs4Rx4PV",
+              "amount": 14200768.337139,
+              "percentage": 18.9345,
+              "valueUsd": 13193874.96
+            },
+            {
+              "rank": 2,
+              "address": "CSqKhyW1cpdyjheAx5HXx4ibcnYrzpL5JywEMAkZixBK",
+              "amount": 10388450.960464,
+              "percentage": 13.8514,
+              "valueUsd": 9651866.7
+            },
+            {
+              "rank": 3,
+              "address": "Fue5m7uwemAhv1uyPSC44hd6UpBgAkubxiFCvBGmc8Ah",
+              "amount": 5498774.619445,
+              "percentage": 7.3317,
+              "valueUsd": 5108888.69
+            },
+            {
+              "rank": 4,
+              "address": "5Je5sHZL5HrF8YDiwZDbpnsRSzzbeNYAjQSx4e2U5Uxd",
+              "amount": 3825968.222648,
+              "percentage": 5.1013,
+              "valueUsd": 3554691.21
+            },
+            {
+              "rank": 5,
+              "address": "DbfGbmN89NGpXoEyuNj49tn29XTAr9Tw7y29bBnsJ74v",
+              "amount": 3291338.544161,
+              "percentage": 4.3885,
+              "valueUsd": 3057968.99
+            },
+            {
+              "rank": 6,
+              "address": "6FmYt5Pfw2jUyKiLdYvA5sCjqf5rc2RZMXyqKxzFMQ9F",
+              "amount": 1839919.066636,
+              "percentage": 2.4532,
+              "valueUsd": 1709461.17
+            },
+            {
+              "rank": 7,
+              "address": "8DfHuYFv7VQ6wgcGtVDN2vtFn5ezF52hHNtPWYcqm8hU",
+              "amount": 1826708.331795,
+              "percentage": 2.4356,
+              "valueUsd": 1697187.13
+            },
+            {
+              "rank": 8,
+              "address": "AuVBa5BkKaxWNTn66GwE2MR7LtnYoFioWQcr1VTcej44",
+              "amount": 1650785.799237,
+              "percentage": 2.2011,
+              "valueUsd": 1533738.24
+            },
+            {
+              "rank": 9,
+              "address": "CdzS4f8yvEpDkGmU2pMzrdmxDmVkz52MP48j2yvEHSsH",
+              "amount": 1650785.799237,
+              "percentage": 2.2011,
+              "valueUsd": 1533738.24
+            },
+            {
+              "rank": 10,
+              "address": "HEzBty781Xrow7wMcxTmCVV93pYZYfHWpd4kSMBcqAQ6",
+              "amount": 1650785.799237,
+              "percentage": 2.2011,
+              "valueUsd": 1533738.24
+            }
+          ],
+          "level": "ELEVATED"
         }
       ]
     },
@@ -10011,6 +10514,88 @@
               "amount": 22257547.9,
               "percentage": 2.2258,
               "valueUsd": 128337.56
+            }
+          ],
+          "level": "ELEVATED"
+        },
+        {
+          "date": "2026-12-22",
+          "circulating_supply": 734094012.56689,
+          "total_supply": 1000000000,
+          "max_supply": 1000000000,
+          "price_usd": 0.00592268,
+          "locked_pct": 0.2659,
+          "top10_pct": 0.593,
+          "top10": [
+            {
+              "rank": 1,
+              "address": "9Wiiyvy8zzbZmJwxevi5CHZKs2VSZW7fvJJjrixviLA6",
+              "amount": 216945030.709837,
+              "percentage": 21.6946,
+              "valueUsd": 1282826.99
+            },
+            {
+              "rank": 2,
+              "address": "5LZkATrLwHYCQj2YuVbjjgsDZzBk6YfL4pFQRJmtboT2",
+              "amount": 107305034.149795,
+              "percentage": 10.7305,
+              "valueUsd": 634510.01
+            },
+            {
+              "rank": 3,
+              "address": "5wHTJGeiVDpGDCFxkmGGxY2PG5WEVoNzKX8MzNBesKsd",
+              "amount": 54447072.179605,
+              "percentage": 5.4447,
+              "valueUsd": 321953.32
+            },
+            {
+              "rank": 4,
+              "address": "Am8MAEorCMAKxphqjAz3Ff59NEwPm4W2eS3DQLi2B4hg",
+              "amount": 44809123.044629,
+              "percentage": 4.4809,
+              "valueUsd": 264962.75
+            },
+            {
+              "rank": 5,
+              "address": "CLNEVwuSAiGsvPtE74yLhda4beNfd8qfZXVKkUcAJZDL",
+              "amount": 42238048.606888,
+              "percentage": 4.2238,
+              "valueUsd": 249759.62
+            },
+            {
+              "rank": 6,
+              "address": "3btQFQxjMsiFpa8VZGSHyBLwzTgxHHw1otK9wy1BYKSM",
+              "amount": 29813713.906,
+              "percentage": 2.9814,
+              "valueUsd": 176292.75
+            },
+            {
+              "rank": 7,
+              "address": "HPjkU5hUR1diprB6Uihqxtr5hkRaJXFEetGjkVyEmoUR",
+              "amount": 25695002.823273,
+              "percentage": 2.5695,
+              "valueUsd": 151938.23
+            },
+            {
+              "rank": 8,
+              "address": "2UL8hbNaoErAYNePqgQYPP9yDCDRZGWbzKW4krLqkhNL",
+              "amount": 24598589.407693,
+              "percentage": 2.4599,
+              "valueUsd": 145454.98
+            },
+            {
+              "rank": 9,
+              "address": "6LY1JzAFVZsP2a2xKrtU6znQMQ5h4i7tocWdgrkZzkzF",
+              "amount": 24166373.094925,
+              "percentage": 2.4166,
+              "valueUsd": 142899.22
+            },
+            {
+              "rank": 10,
+              "address": "BmFdpraQhkiDQE6SnfG5omcA1VwzqfXrwtNYBwWTymy6",
+              "amount": 23012218.925785,
+              "percentage": 2.3012,
+              "valueUsd": 136074.54
             }
           ],
           "level": "ELEVATED"
@@ -11417,6 +12002,88 @@
             }
           ],
           "level": "ELEVATED"
+        },
+        {
+          "date": "2026-12-22",
+          "circulating_supply": 546399977,
+          "total_supply": 699996715.2822942,
+          "max_supply": 1000000000,
+          "price_usd": 0.01748806,
+          "locked_pct": 0.4536,
+          "top10_pct": 0.7152,
+          "top10": [
+            {
+              "rank": 1,
+              "address": "B56RWQGf9RFw7t8gxPzrRvk5VRmB5DoF94aLoJ25YtvG",
+              "amount": 189716232.89287606,
+              "percentage": 27.1024,
+              "valueUsd": 3315631.35
+            },
+            {
+              "rank": 2,
+              "address": "J5BEceL5z1EQ7JBqEFu4BfPN4PYCeQaW3GXrzXFfCzhs",
+              "amount": 117197586.9546973,
+              "percentage": 16.7426,
+              "valueUsd": 2048237.98
+            },
+            {
+              "rank": 3,
+              "address": "8PrhRaSgggvyfx23H2QHGiuYqZjTwVPCkPtCrq3aqp9n",
+              "amount": 50227388.5649099,
+              "percentage": 7.1754,
+              "valueUsd": 877813.68
+            },
+            {
+              "rank": 4,
+              "address": "344jPzUH4mK9iaCtWs7wWAuNwme4RPdTjTpW4PeGZTmm",
+              "amount": 30654345,
+              "percentage": 4.3792,
+              "valueUsd": 535739.65
+            },
+            {
+              "rank": 5,
+              "address": "AhEgQj1ZrTECK982fE8NfoGH1RzwTtw56f8fDMENGewF",
+              "amount": 28062227.92603633,
+              "percentage": 4.0089,
+              "valueUsd": 490437.75
+            },
+            {
+              "rank": 6,
+              "address": "CRAaTBo3BonaritUwZ7tuMWnHMBusG3pzSppznWD4Gjn",
+              "amount": 23331565.82295821,
+              "percentage": 3.3331,
+              "valueUsd": 407760.95
+            },
+            {
+              "rank": 7,
+              "address": "2SZ2TkuEJg3H79kFNLJ9Lg1g74VJiZLhHrJvmAnm49vw",
+              "amount": 18165378.612898014,
+              "percentage": 2.5951,
+              "valueUsd": 317472.56
+            },
+            {
+              "rank": 8,
+              "address": "2so7BVGAQNK2wB8ju8a85aMa2EZSuWbjssvTi5FqLvcV",
+              "amount": 16209928.153742332,
+              "percentage": 2.3157,
+              "valueUsd": 283297.56
+            },
+            {
+              "rank": 9,
+              "address": "79f2x3F8GuREJtHHWg6uwJ145PDuiVvbhyx33mk6j7DS",
+              "amount": 15833976.162022293,
+              "percentage": 2.262,
+              "valueUsd": 276727.13
+            },
+            {
+              "rank": 10,
+              "address": "ByXmPDEzK68zV2werup4fhhhUPwXDWD1PWBqkXEdbQyi",
+              "amount": 11255116.212216437,
+              "percentage": 1.6079,
+              "valueUsd": 196703.34
+            }
+          ],
+          "level": "ELEVATED"
         }
       ]
     },
@@ -12817,6 +13484,88 @@
               "amount": 4785714.41487082,
               "percentage": 2.2871,
               "valueUsd": 847542.65
+            }
+          ],
+          "level": "ELEVATED"
+        },
+        {
+          "date": "2026-12-22",
+          "circulating_supply": 209438598.8386826,
+          "total_supply": 209438598.8386826,
+          "max_supply": 223000000,
+          "price_usd": 0.171147,
+          "locked_pct": 0.0608,
+          "top10_pct": 0.2819,
+          "top10": [
+            {
+              "rank": 1,
+              "address": "9rnoVgXR4YLZ6nDARNGXH2b4pVAZDimeTFXPkTcRRzQk",
+              "amount": 8625426.16186801,
+              "percentage": 4.1184,
+              "valueUsd": 1474903.36
+            },
+            {
+              "rank": 2,
+              "address": "fDoRQFLe9Gwj2LdMnqfNTA7k5WBCCbwywu8rzDJg6BR",
+              "amount": 8156610.39543861,
+              "percentage": 3.8945,
+              "valueUsd": 1394738.28
+            },
+            {
+              "rank": 3,
+              "address": "DMXdUn7YgQuvJv8dWwQSA5cH7jxYBkRXL1aw2sbqp2vu",
+              "amount": 5953932.39122578,
+              "percentage": 2.8428,
+              "valueUsd": 1018091.71
+            },
+            {
+              "rank": 4,
+              "address": "AYXGC7sBnX2LnG4rKPx6Ejod5pUr7vut8vokPwSy5uy6",
+              "amount": 5818658.3464889,
+              "percentage": 2.7782,
+              "valueUsd": 994960.55
+            },
+            {
+              "rank": 5,
+              "address": "AdbyLbVzndJ3VVHPR3hx9iyJgCZ5eWhwuJwLQ8ZSZUTF",
+              "amount": 5745424.46902142,
+              "percentage": 2.7433,
+              "valueUsd": 982437.93
+            },
+            {
+              "rank": 6,
+              "address": "AguTdjmW5SkhepT9qsKsj29SEqiVKsJchsap6Kma9i98",
+              "amount": 5274239.06489655,
+              "percentage": 2.5183,
+              "valueUsd": 901867.66
+            },
+            {
+              "rank": 7,
+              "address": "3B7XAQrLoEMDEGvX8569F9GRb9PcXXocJmj5wvhhei9z",
+              "amount": 5062058.11956716,
+              "percentage": 2.417,
+              "valueUsd": 865585.81
+            },
+            {
+              "rank": 8,
+              "address": "J3AQTnobLXsaMGCRehjP7BPgN5Uwma2UiVZn4aaPieSq",
+              "amount": 4872536.08012393,
+              "percentage": 2.3265,
+              "valueUsd": 833178.52
+            },
+            {
+              "rank": 9,
+              "address": "C7AJF3dELEADEAMqsVexhuyEZfnHQSAgRdWbwjQbvQTk",
+              "amount": 4785714.41487082,
+              "percentage": 2.285,
+              "valueUsd": 818332.46
+            },
+            {
+              "rank": 10,
+              "address": "HLRFLUjxV44EiSHCm8ki8imnoC6WSSv2mKotGd1CTE9v",
+              "amount": 4741417.07198688,
+              "percentage": 2.2639,
+              "valueUsd": 810757.85
             }
           ],
           "level": "ELEVATED"
@@ -14223,6 +14972,88 @@
             }
           ],
           "level": "ELEVATED"
+        },
+        {
+          "date": "2026-12-22",
+          "circulating_supply": 87994247551678.31,
+          "total_supply": 87994247551678.31,
+          "max_supply": 87995282867000.55,
+          "price_usd": 0.00000187,
+          "locked_pct": 0,
+          "top10_pct": 0.4044,
+          "top10": [
+            {
+              "rank": 1,
+              "address": "51yZyDSnec4xnUv7XLRVYcDyV4x3wUtzrDcRaYbmQU5j",
+              "amount": 9625595173273.732,
+              "percentage": 10.9389,
+              "valueUsd": 17927671.59
+            },
+            {
+              "rank": 2,
+              "address": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+              "amount": 8346946754592.07,
+              "percentage": 9.4858,
+              "valueUsd": 15546188.84
+            },
+            {
+              "rank": 3,
+              "address": "5LnceirzvTMr1Knv2gnw71iM96q35PEGeRZ7iRiXYzA7",
+              "amount": 5367288312595.131,
+              "percentage": 6.0996,
+              "valueUsd": 9996574.81
+            },
+            {
+              "rank": 4,
+              "address": "8Mm46CsqxiyAputDUp2cXHg41HE3BfynTeMBDwzrMZQH",
+              "amount": 2608985263345.376,
+              "percentage": 2.9649,
+              "valueUsd": 4859235.21
+            },
+            {
+              "rank": 5,
+              "address": "3B7XAQrLoEMDEGvX8569F9GRb9PcXXocJmj5wvhhei9z",
+              "amount": 2546664743481.263,
+              "percentage": 2.8941,
+              "valueUsd": 4743163.24
+            },
+            {
+              "rank": 6,
+              "address": "7Uc3WjHJrx39jFXLoAj4xSJZvHnwdFuaPocp4Me8YvYG",
+              "amount": 1937514492043.1677,
+              "percentage": 2.2019,
+              "valueUsd": 3608620.86
+            },
+            {
+              "rank": 7,
+              "address": "2Ejnns2Fd5gsZdFJbnkZmQEwbrgoiMc2ikKcS2z2Ps3e",
+              "amount": 1564339660661.5303,
+              "percentage": 1.7778,
+              "valueUsd": 2913582.71
+            },
+            {
+              "rank": 8,
+              "address": "AVPKzX2QZ8E23SWR728yhMTnnqr9UjAZdgemfaE3qHg5",
+              "amount": 1307577187424.718,
+              "percentage": 1.486,
+              "valueUsd": 2435362.59
+            },
+            {
+              "rank": 9,
+              "address": "Am8MAEorCMAKxphqjAz3Ff59NEwPm4W2eS3DQLi2B4hg",
+              "amount": 1183919148324.0588,
+              "percentage": 1.3455,
+              "valueUsd": 2205049.49
+            },
+            {
+              "rank": 10,
+              "address": "1tjoQzWg21ceMAhyLVs4s2Zc1Pm27mLTcJ9EfEFu7km",
+              "amount": 1093922415477.8933,
+              "percentage": 1.2432,
+              "valueUsd": 2037430.57
+            }
+          ],
+          "level": "ELEVATED"
         }
       ]
     },
@@ -15623,6 +16454,88 @@
               "amount": 14022149.111901,
               "percentage": 1.4038,
               "valueUsd": 1586458.07
+            }
+          ],
+          "level": "ELEVATED"
+        },
+        {
+          "date": "2026-12-22",
+          "circulating_supply": 998926392,
+          "total_supply": 998926392,
+          "max_supply": 998926392,
+          "price_usd": 0.104176,
+          "locked_pct": 0,
+          "top10_pct": 0.4531,
+          "top10": [
+            {
+              "rank": 1,
+              "address": "51yZyDSnec4xnUv7XLRVYcDyV4x3wUtzrDcRaYbmQU5j",
+              "amount": 175887378.238713,
+              "percentage": 17.6092,
+              "valueUsd": 18400983.11
+            },
+            {
+              "rank": 2,
+              "address": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+              "amount": 109101533.702538,
+              "percentage": 10.9229,
+              "valueUsd": 11413982.63
+            },
+            {
+              "rank": 3,
+              "address": "CMivUnnbDHxLq9ChV1bSuiQE5ycZf6JVvFFDePMHhHYK",
+              "amount": 41427168.999793,
+              "percentage": 4.1475,
+              "valueUsd": 4334026.95
+            },
+            {
+              "rank": 4,
+              "address": "CBEADkb8TZAXHjVE3zwad4L995GZE7rJcacJ7asebkVG",
+              "amount": 24794116.636751,
+              "percentage": 2.4823,
+              "valueUsd": 2593910.52
+            },
+            {
+              "rank": 5,
+              "address": "AVPKzX2QZ8E23SWR728yhMTnnqr9UjAZdgemfaE3qHg5",
+              "amount": 23634695.371169,
+              "percentage": 2.3662,
+              "valueUsd": 2472614.21
+            },
+            {
+              "rank": 6,
+              "address": "EFE3j1pcSP1paUzA86zW7989ZjsFP2J7ginyUqo4ewqR",
+              "amount": 18257711.665574,
+              "percentage": 1.8279,
+              "valueUsd": 1910085.01
+            },
+            {
+              "rank": 7,
+              "address": "DCCkmmxPBS7MydoLZpNwr9NuxEdRr2UFkqr8sh9KT131",
+              "amount": 16242342.347034,
+              "percentage": 1.6261,
+              "valueUsd": 1699241.13
+            },
+            {
+              "rank": 8,
+              "address": "5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",
+              "amount": 14791155.972352,
+              "percentage": 1.4808,
+              "valueUsd": 1547420.94
+            },
+            {
+              "rank": 9,
+              "address": "4xLpwxgYuPwPvtQjE94RLS4WZ4aD8NJYYKr2AJk99Qdg",
+              "amount": 14445704.228784,
+              "percentage": 1.4463,
+              "valueUsd": 1511280.47
+            },
+            {
+              "rank": 10,
+              "address": "3B7XAQrLoEMDEGvX8569F9GRb9PcXXocJmj5wvhhei9z",
+              "amount": 14022149.111901,
+              "percentage": 1.4038,
+              "valueUsd": 1466968.99
             }
           ],
           "level": "ELEVATED"
